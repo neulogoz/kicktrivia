@@ -189,3 +189,24 @@ figcaption { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
   .league-pills { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; }
   .league-pill { flex: 0 0 auto; }
 }
+
+/* Predictor game */
+.pred-match { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 18px; margin: 16px 0; }
+.pred-meta { font-size: 14px; margin: 0 0 6px; opacity: .8; }
+.pred-teams { font-size: 20px; font-weight: 700; margin: 0 0 12px; }
+.pred-vs { opacity: .6; font-weight: 400; }
+.pred-pick { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.pred-team-pick { display: flex; align-items: center; gap: 10px; }
+.stepper { display: inline-flex; align-items: center; gap: 6px; }
+.step-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--card-border); background: var(--card); color: var(--ink); font-size: 20px; line-height: 1; cursor: pointer; }
+.step-val { min-width: 28px; text-align: center; font-size: 22px; font-weight: 700; }
+.pred-dash { font-size: 22px; font-weight: 700; }
+.pred-our { margin: 12px 0 0; padding: 10px 12px; background: var(--gold); color: #0b1f14; border-radius: 10px; }
+.predictor-btn { background: var(--gold); color: #0b1f14; border: none; border-radius: 999px; padding: 12px 22px; font-size: 16px; font-weight: 700; cursor: pointer; }
+.predictor-btn.secondary { background: var(--card); color: var(--ink); border: 1px solid var(--card-border); }
+.predictor-result { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 18px; margin: 16px 0; }
+/* Matchday */
+.fixture-table { width: 100%; border-collapse: collapse; margin: 8px 0 20px; }
+.fixture-table th, .fixture-table td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--card-border); }
+.highlight-card { background: var(--card); border: 1px solid var(--card-border); border-radius: 14px; padding: 18px; margin: 16px 0; }
+.highlight-card h3 { margin: 0 0 6px; }
