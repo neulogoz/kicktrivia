@@ -4,17 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Football League Tables &amp; Standings | KickTrivia</title>
-  <meta name="description" content="Live football league tables for England, Spain, Italy, Germany, France and Indonesia. Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and Liga 1, updated in real time.">
+  <meta name="description" content="Live football league tables for England, Spain, Italy, Germany, France and Indonesia, plus the UEFA Champions League. Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga 1 and Champions League, updated in real time.">
   <link rel="canonical" href="https://kicktrivia-teal.vercel.app/standings/">
   <link rel="icon" type="image/svg+xml" href="/assets/img/logo.svg">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Football League Tables &amp; Standings | KickTrivia">
-  <meta property="og:description" content="Live league tables for the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and Liga 1 — updated in real time.">
+  <meta property="og:description" content="Live league tables for the Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga 1 and Champions League — updated in real time.">
   <meta property="og:url" content="https://kicktrivia-teal.vercel.app/standings/">
   <meta property="og:site_name" content="KickTrivia">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Football League Tables &amp; Standings | KickTrivia">
-  <meta name="twitter:description" content="Live league tables for the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and Liga 1 — updated in real time.">
+  <meta name="twitter:description" content="Live league tables for the Premier League, La Liga, Serie A, Bundesliga, Ligue 1, Liga 1 and Champions League — updated in real time.">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kicktrivia-teal.vercel.app/"},{"@type":"ListItem","position":2,"name":"Standings","item":"https://kicktrivia-teal.vercel.app/standings/"}]}
@@ -43,7 +43,7 @@
       <article class="article">
         <p class="breadcrumb"><a href="/">Home</a> &rsaquo; Standings</p>
         <h1>Football League Tables</h1>
-        <p>Live league tables for the six competitions our quizzes cover most — England, Spain, Italy, Germany, France and Indonesia. Tables update in real time as matches finish. Tap a league to switch.</p>
+        <p>Live league tables for the seven competitions our quizzes cover most — England, Spain, Italy, Germany, France, Indonesia and the UEFA Champions League. Tables update in real time as matches finish. Tap a league to switch.</p>
         <div class="tabs" role="tablist" aria-label="Leagues">
           <button class="tab-btn active" data-tab="ENG" role="tab" aria-selected="true">England</button>
           <button class="tab-btn" data-tab="ESP" role="tab" aria-selected="false">Spain</button>
@@ -51,6 +51,7 @@
           <button class="tab-btn" data-tab="GER" role="tab" aria-selected="false">Germany</button>
           <button class="tab-btn" data-tab="FRA" role="tab" aria-selected="false">France</button>
           <button class="tab-btn" data-tab="IDN" role="tab" aria-selected="false">Indonesia</button>
+          <button class="tab-btn" data-tab="UCL" role="tab" aria-selected="false">Champions League</button>
         </div>
         <div class="tab-wrapper">
           <!-- Dengan menaruh semua script di dalam HTML secara langsung, ScoreAxis merender sempurna -->
@@ -71,6 +72,9 @@
           </div>
           <div id="IDN" class="tabcontent">
             <div id="widget-wrt7mumh7146" class="scoreaxis-widget" style="width: 100%;height: auto;font-size: 14px;background-color: #ffffff;color: #141416;border: 1px solid;border-color: #ecf1f7;overflow: auto;"><script src="https://widgets.scoreaxis.com/api/football/league-table/623225c009ac1611ee0dc0f6?widgetId=wrt7mumh7146&lang=id&teamLogo=1&tableLines=0&homeAway=1&header=1&position=1&goals=1&gamesCount=1&diff=1&winCount=1&drawCount=1&loseCount=1&lastGames=1&points=1&teamsLimit=all&links=1&noFollowLinks=0&font=poppins&fontSize=14&rowDensity=100&widgetWidth=auto&widgetHeight=auto&bodyColor=%23ffffff&textColor=%23141416&linkColor=%23141416&borderColor=%23ecf1f7&tabColor=%23f3f8fd" async></script></div>
+          </div>
+          <div id="UCL" class="tabcontent">
+            <div id="widget-k6hpmxh2ff7r" class="scoreaxis-widget" style="width: auto;height: auto;font-size: 14px;background-color: #ffffff;color: #141416;border: 1px solid;border-color: #ecf1f7;overflow: auto;"><script src="https://widgets.scoreaxis.com/api/football/league-table/6232267fbf1fa71a67215dfc?widgetId=k6hpmxh2ff7r&lang=en&highlightTeamColor=%23ffd000&teamLogo=1&tableLines=0&homeAway=1&header=1&position=1&goals=1&gamesCount=1&diff=1&winCount=1&drawCount=1&loseCount=1&lastGames=1&points=1&teamsLimit=all&links=1&noFollowLinks=0&font=heebo&fontSize=14&rowDensity=100&widgetWidth=auto&widgetHeight=auto&bodyColor=%23ffffff&textColor=%23141416&linkColor=%23141416&borderColor=%23ecf1f7&tabColor=%23f3f8fd" async></script><div class="widget-main-link" style="padding: 6px 12px;font-weight: 500;">Live data by <a href="https://www.scoreaxis.com/" style="color: inherit;">Scoreaxis</a></div></div>
           </div>
         </div>
         <p class="credits">Tables update in real time. Data by ScoreAxis.</p>
