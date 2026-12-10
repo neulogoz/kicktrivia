@@ -425,7 +425,16 @@ ${levelRows}
           </tbody>
         </table>
 
-        <!-- ADSTERRA: Banner 300x250 — install after domain approval. Place below the score table. Do not paste ad code here before approval. -->
+        <script>
+  atOptions = {
+    'key' : 'c81ceb17564703e5eb6806dfb637be50',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/c81ceb17564703e5eb6806dfb637be50"></script>
         <!-- ADSTERRA: Native Banner — install after domain approval. Place after the result / before the next quizzes. Do not paste ad code here before approval. -->
 
         <h2>Try next quiz</h2>
