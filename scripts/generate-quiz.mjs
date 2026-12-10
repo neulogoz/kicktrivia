@@ -25,7 +25,7 @@
  * parent directory of this script).
  *
  * Content rules (enforced in the prompt AND in code):
- * - English, Tier 1 (US/UK) audience. Only established, verifiable
+ * - English, global audience (primary markets: US/UK Tier 1). Only established, verifiable
  *   facts — no invented statistics, records, dates, quotes, or
  *   transfer news. A transfer question must state whether the news
  *   is a rumor, a negotiation, or official, and name its source.
@@ -165,7 +165,7 @@ function buildPrompt(topic, existing, previousErrors) {
     .filter((q) => (q.topic || "") === topic.topic)
     .flatMap((q) => (q.questions || []).map((x) => x.text));
   return [
-    `You write one football/entertainment quiz for KickTrivia, a free quiz site for US and UK readers. Output ONLY valid JSON, no markdown, no explanation.`,
+    `You write one football/entertainment quiz for KickTrivia, a free quiz site for football fans around the world. Our main readers are in the US and UK, but the copy must read as global \u2014 never address readers as US or UK fans, and never limit a quiz to one country. Output ONLY valid JSON, no markdown, no explanation.`,
     ``,
     `Planned quiz (follow it, but fix the title if it embeds a question count other than 10 — every quiz has exactly 10 questions):`,
     `- Title: ${topic.title}`,
@@ -192,10 +192,10 @@ function buildPrompt(topic, existing, previousErrors) {
     `  "difficulty": "${topic.difficulty}",`,
     `  "description": "1-2 sentences, <= 160 chars, for the meta description",`,
     `  "blurb": "1-2 sentences for the quiz card on the archive page",`,
-    `  "intro": ["paragraph 1 (2-3 sentences)", "paragraph 2 (2-3 sentences)", "paragraph 3 (2-3 sentences, what the quiz covers and how scoring works)"],`,
+    `  "intro": ["paragraph 1 (2-3 sentences, professional tone, written for football fans around the world)", "paragraph 2 (2-3 sentences)", "paragraph 3 (2-3 sentences, what the quiz covers and how scoring works)"],`,
     `  "questions": [ exactly 10 items, each: {"text": "question", "options": ["4 distinct plausible options"], "correctIndex": 0-3, "fact": "one-line fact that proves the answer"} ]`,
     `}`,
-    `Rules: exactly 10 questions; exactly 4 options per question, all distinct; exactly one correct answer; the correct answer must not always sit in the same position — vary correctIndex across questions; facts must be short and prove the answer.`,
+    `Rules: exactly 10 questions; exactly 4 options per question, all distinct; exactly one correct answer; the correct answer must not always sit in the same position — vary correctIndex across questions; facts must be short and prove the answer. Tone: professional and confident, written for a worldwide audience. Never mention the US, UK, or any single country as the audience.`,
     previousErrors ? `\nYour previous output was REJECTED for these reasons — fix all of them:\n${previousErrors.map((e) => `- ${e}`).join("\n")}` : ``,
   ].join("\n");
 }
