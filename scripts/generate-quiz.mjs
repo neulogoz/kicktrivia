@@ -387,6 +387,9 @@ ${faqLd}
       <nav class="main-nav" aria-label="Main">
         <a href="/">Home</a>
         <a href="/quizzes/">All Quizzes</a>
+        <a href="/standings/">Standings</a>
+        <a href="/matchday/">Matchday</a>
+        <a href="/predictor/">Predictor</a>
         <a href="/about/">About</a>
         <a href="/contact/">Contact</a>
       </nav>
@@ -451,6 +454,9 @@ ${faqHtml}
         <a href="/privacy/">Privacy Policy</a>
         <a href="/contact/">Contact</a>
         <a href="/quizzes/">All Quizzes</a>
+        <a href="/standings/">Standings</a>
+        <a href="/matchday/">Matchday</a>
+        <a href="/predictor/">Predictor</a>
       </nav>
       <p>© 2026 KickTrivia. All rights reserved.</p>
       <p class="disclaimer">KickTrivia is an independent quiz site. It is not affiliated with, endorsed by, or connected to FIFA, UEFA, the Premier League, or any club or broadcaster. Team and competition names are used only to identify the subject of a quiz question.</p>
