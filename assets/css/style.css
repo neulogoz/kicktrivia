@@ -176,3 +176,7 @@ figcaption { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
   table.score-table, table.answer-key { font-size: 14px; }
   .score-table th, .score-table td, .answer-key th, .answer-key td { padding: 8px; }
 }
+
+/* Standings: stacked league tables (all visible so widgets render) */
+.league-section { margin: 2.25rem 0; }
+.league-section h2 { margin-bottom: 0.9rem; }
