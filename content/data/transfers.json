@@ -3,28 +3,73 @@
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
     {
-      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat forme",
+      "title": "The pressure's on Man United to sign quality reinforcements in January",
+      "summary": "Manchester United faces pressure to secure quality reinforcements during the January transfer window.",
       "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
       "player": "",
-      "clubs": [],
+      "clubs": [
+        "Man United"
+      ],
       "firstSeen": "2026-12-10",
-      "published": "2026-12-09",
-      "classifiedBy": "rules"
+      "published": "2026-12-10",
+      "classifiedBy": "gemini"
     },
     {
-      "title": "Transfer rumors, news: Man United, Liverpool eye Udogie to add left-back depth",
-      "summary": "Ollie Watkins is reportedly linked with a move back to the Premier League after a short stint in Saudi Arabia. Transfer Talk has the latest.",
+      "title": "Transfer rumors, news: Watkins to make a return to the Premier League?",
+      "summary": "Ollie Watkins is rumored to be linked with a move back to the Premier League following a stint in Saudi Arabia.",
       "status": "rumor",
       "source": "ESPN",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
-      "player": "",
+      "player": "Ollie Watkins",
       "clubs": [],
       "firstSeen": "2026-12-10",
+      "published": "2026-12-10",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "summary": "Arsenal have ended their pursuit of Vinicius Jr according to Thursday gossip reports.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+      "player": "Vinicius Jr",
+      "clubs": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "firstSeen": "2026-12-10",
       "published": "2026-12-09",
-      "classifiedBy": "rules"
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
+      "summary": "Newspaper reports indicate that Liverpool are increasingly likely to re-sign a defender.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
+      "player": "",
+      "clubs": [
+        "Liverpool"
+      ],
+      "firstSeen": "2026-12-10",
+      "published": "2026-12-08",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Rice signs new Arsenal contract until 2031",
+      "summary": "Declan Rice has officially signed a new long-term contract with Arsenal until 2031.",
+      "status": "official",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
+      "player": "Declan Rice",
+      "clubs": [
+        "Arsenal"
+      ],
+      "firstSeen": "2026-12-10",
+      "published": "2026-12-08",
+      "classifiedBy": "gemini"
     },
     {
       "title": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
@@ -36,30 +81,6 @@
       "clubs": [],
       "firstSeen": "2026-12-10",
       "published": "2026-12-09",
-      "classifiedBy": "rules"
-    },
-    {
-      "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
-      "player": "",
-      "clubs": [],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-08",
-      "classifiedBy": "rules"
-    },
-    {
-      "title": "Rice signs new Arsenal contract until 2031",
-      "summary": "Declan Rice has signed a new long-term contract at Arsenal.",
-      "status": "official",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
-      "player": "",
-      "clubs": [],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-08",
       "classifiedBy": "rules"
     },
     {
