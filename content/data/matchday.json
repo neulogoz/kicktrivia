@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-12-10",
+  "source": "test-fixture",
+  "fixtures": [
+    {
+      "away": "Brentford",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Fulham",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-12T15:00:00Z"
+    },
+    {
+      "away": "Newcastle United",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Ipswich Town",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-12T15:00:00Z"
+    },
+    {
+      "away": "Leeds United",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Liverpool",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-12T15:00:00Z"
+    },
+    {
+      "away": "Chelsea",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Manchester City",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-12T17:30:00Z"
+    },
+    {
+      "away": "Bournemouth",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Arsenal",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-13T14:00:00Z"
+    },
+    {
+      "away": "Everton",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Brighton & Hove Albion",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-13T14:00:00Z"
+    },
+    {
+      "away": "Nottingham Forest",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Sunderland",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-13T14:00:00Z"
+    },
+    {
+      "away": "Aston Villa",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Coventry City",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-13T16:30:00Z"
+    },
+    {
+      "away": "Manchester United",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Crystal Palace",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-13T19:00:00Z"
+    },
+    {
+      "away": "Tottenham Hotspur",
+      "awayScore": null,
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "home": "Hull City",
+      "homeScore": null,
+      "matchday": 15,
+      "status": "TIMED",
+      "utcDate": "2026-12-14T20:00:00Z"
+    }
+  ],
+  "results": []
+}
