@@ -3,6 +3,63 @@
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
     {
+      "title": "Emery signs new Villa deal until 2031",
+      "summary": "Aston Villa manager Unai Emery has signed a new contract running until 2031.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
+      "player": "",
+      "clubs": [
+        "Aston Villa"
+      ],
+      "firstSeen": "2026-12-10",
+      "published": "2026-12-10",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Emery signs new long-term Aston Villa deal",
+      "summary": "Unai Emery has committed his future to Aston Villa by signing a new five-year deal.",
+      "status": "official",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
+      "player": "",
+      "clubs": [
+        "Aston Villa"
+      ],
+      "firstSeen": "2026-12-10",
+      "published": "2026-12-10",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+      "summary": "Arsenal have ended their pursuit of Vinicius Jr according to Thursday gossip.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+      "player": "Vinicius Jr",
+      "clubs": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "firstSeen": "2026-12-10",
+      "published": "2026-12-09",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Rice signs new Arsenal contract until 2031",
+      "summary": "Declan Rice has signed a new long-term contract at Arsenal.",
+      "status": "official",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
+      "player": "Declan Rice",
+      "clubs": [
+        "Arsenal"
+      ],
+      "firstSeen": "2026-12-10",
+      "published": "2026-12-08",
+      "classifiedBy": "gemini"
+    },
+    {
       "title": "The pressure's on Man United to sign quality reinforcements in January",
       "summary": "Manchester United faces pressure to secure quality reinforcements during the January transfer window.",
       "status": "rumor",
@@ -29,21 +86,6 @@
       "classifiedBy": "gemini"
     },
     {
-      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "summary": "Arsenal have ended their pursuit of Vinicius Jr according to Thursday gossip reports.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
-      "player": "Vinicius Jr",
-      "clubs": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-09",
-      "classifiedBy": "gemini"
-    },
-    {
       "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
       "summary": "Newspaper reports indicate that Liverpool are increasingly likely to re-sign a defender.",
       "status": "rumor",
@@ -52,20 +94,6 @@
       "player": "",
       "clubs": [
         "Liverpool"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-08",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Rice signs new Arsenal contract until 2031",
-      "summary": "Declan Rice has officially signed a new long-term contract with Arsenal until 2031.",
-      "status": "official",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
-      "player": "Declan Rice",
-      "clubs": [
-        "Arsenal"
       ],
       "firstSeen": "2026-12-10",
       "published": "2026-12-08",
@@ -81,18 +109,6 @@
       "clubs": [],
       "firstSeen": "2026-12-10",
       "published": "2026-12-09",
-      "classifiedBy": "rules"
-    },
-    {
-      "title": "Maresca 'did not speak' about Man City charges when joining",
-      "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
-      "player": "",
-      "clubs": [],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-07",
       "classifiedBy": "rules"
     }
   ]
