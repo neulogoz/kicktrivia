@@ -1,0 +1,43 @@
+name: Daily Content
+
+on:
+  schedule:
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-content
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Generate transfers + matchday with Gemini and football-data.org
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: node scripts/generate-content.mjs
+
+      - name: Commit and push
+        run: |
+          git config user.name "KickTrivia Bot"
+          git config user.email "kicktrivia-bot@users.noreply.github.com"
+          git add content/data transfers matchday predictor sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No new content generated — nothing to commit."
+          else
+            git commit -m "Daily content: transfers + matchday"
+            git push
+          fi
