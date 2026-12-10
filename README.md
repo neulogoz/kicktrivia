@@ -2,7 +2,7 @@
 
 Free football quizzes, transfer news with a quiz, and legal big-match schedules — in English, for US/UK/Canada/Europe (Tier 1) readers.
 
-- **Live site (planned):** https://kicktrivia.vercel.app/ (Vercel Hobby, free)
+- **Live site (planned):** https://kicktrivia-teal.vercel.app/ (Vercel Hobby, free)
 - **Repo:** https://github.com/uchihasig/kicktrivia
 - **Monetization:** Adsterra only (Popunder + Social Bar + Native Banner + Banner 300x250) — installed only after the domain is approved. No real ad code is in this repo yet, only clearly-marked comment placeholders.
 - **Status:** Scaffold + first quiz live locally, 10 December 2026. Not deployed yet.
@@ -78,7 +78,7 @@ robots.txt  sitemap.xml  404.html  vercel.json
 ## Still missing / TODO
 
 - [ ] Push this scaffold to https://github.com/uchihasig/kicktrivia (repo was created manually; do not push from here without confirmation)
-- [ ] Create the Vercel project from the repo; confirm `kicktrivia.vercel.app` is available
+- [ ] Create the Vercel project from the repo; confirm `kicktrivia-teal.vercel.app` is available
 - [ ] Adsterra: add + verify the domain, create the 4 zones, replace placeholders with real code
 - [ ] Gemini key (GitHub Secret) + daily quiz GitHub Actions workflow
 - [ ] Google Analytics (GA4) + Google Search Console + Bing Webmaster Tools

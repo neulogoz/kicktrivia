@@ -140,3 +140,10 @@ table.score-table { width: 100%; border-collapse: collapse; margin: 16px 0; font
 .site-footer nav { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 12px; }
 .site-footer a { color: var(--muted); }
 .disclaimer { font-size: 13px; }
+
+/* Images */
+.hero-img { display: block; width: 100%; height: auto; margin-top: 26px; border-radius: var(--radius); border: 1px solid var(--card-border); }
+.card-thumb { display: block; width: calc(100% + 40px); margin: -20px -20px 14px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
+.article-img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--card-border); margin: 18px 0 6px; }
+figcaption { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
+.credits { font-size: 13px; }

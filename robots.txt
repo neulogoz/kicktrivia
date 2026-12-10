@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kicktrivia.vercel.app/sitemap.xml
+Sitemap: https://kicktrivia-teal.vercel.app/sitemap.xml
