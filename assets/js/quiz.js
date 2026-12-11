@@ -3,7 +3,10 @@
    20 seconds per question. Immediate feedback on every answer (correct/wrong
    + the right answer + a one-line fact) — never a silent or dead button.
    Score is kept in memory only; "played on this device" is a localStorage
-   counter, clearly labelled, and no play counts are invented. */
+   counter, clearly labelled, and no play counts are invented.
+   Optional mode: quiz-data "mode":"sudden-death" ends the quiz on the
+   first wrong answer or timeout. Current correct-answer streak is
+   shown in the progress line in every mode. */
 (function () {
   "use strict";
   var dataEl = document.getElementById("quiz-data");
@@ -13,8 +16,9 @@
   var QUIZ;
   try { QUIZ = JSON.parse(dataEl.textContent); } catch (e) { return; }
   var SECONDS = QUIZ.secondsPerQuestion || 20;
+  var SUDDEN_DEATH = QUIZ.mode === "sudden-death";
   var questions = QUIZ.questions || [];
-  var index = 0, score = 0, timerId = null, timeLeft = SECONDS, answered = false;
+  var index = 0, score = 0, streak = 0, timerId = null, timeLeft = SECONDS, answered = false;
 
   function el(id) { return document.getElementById(id); }
   function toast(msg) {
@@ -29,14 +33,16 @@
     box.innerHTML =
       '<div class="quiz-start">' +
       "<p><strong>" + questions.length + " questions &middot; " + SECONDS + " seconds each</strong></p>" +
-      "<p>Answer fast — the timer moves on when it hits zero. Your score and fan level appear at the end, with the full answer key.</p>" +
+      (SUDDEN_DEATH
+        ? "<p><strong>Sudden Death:</strong> one wrong answer — or one timeout — and the quiz ends. How many can you survive?</p>"
+        : "<p>Answer fast — the timer moves on when it hits zero. Your score and fan level appear at the end, with the full answer key.</p>") +
       '<button class="btn" id="quiz-start-btn" type="button">Start Quiz</button>' +
       "</div>";
     el("quiz-start-btn").addEventListener("click", startQuiz);
   }
 
   function startQuiz() {
-    index = 0; score = 0;
+    index = 0; score = 0; streak = 0;
     renderQuestion();
   }
 
@@ -48,10 +54,10 @@
     var imgHtml = q.image
       ? '<p class="question-image"><img src="' + escapeHtml(q.image) + '" alt="' +
         escapeHtml(q.imageAlt || "Player silhouette") +
-        '" style="max-width:100%;height:auto;border-radius:12px;display:block;margin:0 auto" loading="lazy"></p>'
+        '" style="max-width:100%;max-height:320px;width:auto;height:auto;border-radius:12px;display:block;margin:0 auto" loading="lazy"></p>'
       : "";
     var html =
-      '<div class="quiz-progress"><span>Question ' + (index + 1) + " of " + questions.length + '</span><span class="timer" id="quiz-timer">' + timeLeft + 's</span></div>' +
+      '<div class="quiz-progress"><span>Question ' + (index + 1) + " of " + questions.length + '</span><span class="streak">Streak &times;' + streak + '</span><span class="timer" id="quiz-timer">' + timeLeft + 's</span></div>' +
       '<div class="progress-bar"><span style="width:' + pct + '%"></span></div>' +
       imgHtml +
       '<p class="question">' + escapeHtml(q.text) + "</p>" +
@@ -88,7 +94,8 @@
     clearInterval(timerId);
     var q = questions[index];
     var correct = choice === q.correctIndex;
-    if (correct) score += 1;
+    if (correct) { score += 1; streak += 1; } else { streak = 0; }
+    var suddenEnd = SUDDEN_DEATH && !correct;
 
     var btns = box.querySelectorAll(".options button");
     btns.forEach(function (b, i) {
@@ -104,15 +111,17 @@
       : (choice === -1 ? "Time up! No point this time." : "Not quite — no point this time.");
     fb.innerHTML =
       "<p><strong>" + verdict + "</strong></p>" +
+      (suddenEnd ? "<p><strong>Sudden Death — quiz over.</strong> You survived " + score + (score === 1 ? " question." : " questions.") + "</p>" : "") +
       '<p class="fact">' + escapeHtml(q.fact) + "</p>" +
       '<button class="btn" id="quiz-next-btn" type="button">' +
-      (index + 1 < questions.length ? "Next Question" : "See My Result") +
+      (!suddenEnd && index + 1 < questions.length ? "Next Question" : "See My Result") +
       "</button>";
     fb.hidden = false;
     el("quiz-next-btn").addEventListener("click", function () {
+      if (suddenEnd) { renderResult(true); return; }
       index += 1;
       if (index < questions.length) renderQuestion();
-      else renderResult();
+      else renderResult(false);
     });
   }
 
@@ -124,9 +133,11 @@
     return levels[levels.length - 1] || { label: "Fan", message: "" };
   }
 
-  function renderResult() {
+  function renderResult(suddenEnd) {
     var level = levelFor(score);
-    var shareText = "I scored " + score + "/" + questions.length + " (" + level.label + ") on the KickTrivia quiz \"" + QUIZ.title + "\" — can you beat me?";
+    var shareText = suddenEnd
+      ? "Sudden Death: I survived " + score + (score === 1 ? " question" : " questions") + " (" + level.label + ") on the KickTrivia quiz \"" + QUIZ.title + "\" — can you beat me?"
+      : "I scored " + score + "/" + questions.length + " (" + level.label + ") on the KickTrivia quiz \"" + QUIZ.title + "\" — can you beat me?";
     var pageUrl = window.location.href.split("#")[0];
     var waUrl = "https://wa.me/?text=" + encodeURIComponent(shareText + " " + pageUrl);
 
@@ -137,7 +148,9 @@
 
     box.innerHTML =
       '<div class="result">' +
-      "<p>Your score</p>" +
+      (suddenEnd
+        ? "<p>Sudden Death — you survived " + score + (score === 1 ? " question" : " questions") + "</p>"
+        : "<p>Your score</p>") +
       '<p class="score-big">' + score + " / " + questions.length + "</p>" +
       '<p class="level">' + escapeHtml(level.label) + "</p>" +
       "<p>" + escapeHtml(level.message) + "</p>" +

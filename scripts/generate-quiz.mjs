@@ -13,8 +13,8 @@
  * 3. Validates the JSON strictly (schema, 10 questions, unique options,
  *    no repeated questions vs. already-published quizzes, unique slug).
  * 4. Writes content/quizzes/<slug>.json and the matching quiz page
- *    quiz/<slug>/index.html, prepends a card to quizzes/index.html,
- *    and adds the URL to sitemap.xml.
+ *    quiz/<slug>/index.html, prepends a card to the homepage grid and
+ *    to quizzes/index.html, and adds the URL to sitemap.xml.
  * 5. Exports QUIZ_SLUG / QUIZ_TITLE to $GITHUB_ENV for the commit step.
  *
  * Local test hook (never set in Actions): QUIZ_FIXTURE=<path-to-json>
@@ -49,6 +49,19 @@ const LEVELS = [
   { label: "Super Fan", min: 7, max: 8, message: "You really know your football. Most fans stop below you." },
   { label: "Living Legend", min: 9, max: 10, message: "Almost nobody scores this high. Share your score and challenge a friend." },
 ];
+
+// Entertainment quizzes must not get football level copy (the movie
+// quiz shipped with "Bench Warmer / You really know your football").
+const ENTERTAINMENT_LEVELS = [
+  { label: "Casual Fan", min: 0, max: 3, message: "You catch the big releases — time for a marathon." },
+  { label: "Pop Culture Fan", min: 4, max: 6, message: "Solid knowledge. The hard quizzes below will push you further." },
+  { label: "Super Fan", min: 7, max: 8, message: "You really know your pop culture. Most fans stop below you." },
+  { label: "Pop Culture Legend", min: 9, max: 10, message: "Almost nobody scores this high. Share your score and challenge a friend." },
+];
+
+function levelsFor(category) {
+  return category === "Entertainment" ? ENTERTAINMENT_LEVELS : LEVELS;
+}
 
 // Topic queue in the 30-day pack's calendar order. Titles that embed a
 // question count (e.g. "15 Star Players") are rewritten to 10, because
@@ -289,12 +302,13 @@ function cardHtml(q) {
 }
 
 function renderQuizPage(quiz, others, queueNext) {
+  const levels = levelsFor(quiz.category);
   const pageJson = {
     category: quiz.category,
     difficulty: quiz.difficulty,
     id: quiz.id,
     language: "en",
-    levels: LEVELS,
+    levels,
     questions: quiz.questions,
     secondsPerQuestion: SECONDS_PER_QUESTION,
     title: quiz.title,
@@ -303,10 +317,10 @@ function renderQuizPage(quiz, others, queueNext) {
   const shortTitle = quiz.title.includes("?") ? quiz.title.slice(0, quiz.title.indexOf("?") + 1) : quiz.title;
   const introHtml = quiz.intro.map((p) => `        <p>${escHtml(p)}</p>`).join("\n");
   const closing = `        <p>This is the latest quiz on KickTrivia, and new quizzes arrive every day. Play this one now, share your score, and come back tomorrow for the next.</p>`;
-  const levelRows = LEVELS.map((l) => `            <tr><td>${l.min}–${l.max}</td><td>${escHtml(l.label)}</td><td>${escHtml(l.message)}</td></tr>`).join("\n");
+  const levelRows = levels.map((l) => `            <tr><td>${l.min}–${l.max}</td><td>${escHtml(l.label)}</td><td>${escHtml(l.message)}</td></tr>`).join("\n");
   const faqJson = [
     { q: "How many questions are in this quiz?", a: "Ten questions, each with four answer options and a 20-second timer." },
-    { q: "What are the fan levels?", a: "0–3 is Bench Warmer, 4–6 is Regular Fan, 7–8 is Super Fan, and 9–10 is Living Legend." },
+    { q: "What are the fan levels?", a: levels.map((l) => `${l.min}–${l.max} is ${l.label}`).join(", ").replace(/, ([^,]*)$/, ", and $1") + "." },
     { q: "Can I see the answers after I finish?", a: "Yes — the full answer key with a one-line fact for every question appears on the results screen." },
   ];
   const faqLd = JSON.stringify({
@@ -342,9 +356,11 @@ function renderQuizPage(quiz, others, queueNext) {
   <meta property="og:description" content="${escHtml(quiz.description)}">
   <meta property="og:url" content="${SITE_URL}/quiz/${quiz.id}/">
   <meta property="og:site_name" content="KickTrivia">
+  <meta property="og:image" content="${SITE_URL}/assets/img/hero-illustration.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escHtml(quiz.title)}">
   <meta name="twitter:description" content="${escHtml(quiz.description)}">
+  <meta name="twitter:image" content="${SITE_URL}/assets/img/hero-illustration.jpg">
   <link rel="stylesheet" href="/assets/css/style.css">
   <script type="application/ld+json">
   {
@@ -352,8 +368,9 @@ function renderQuizPage(quiz, others, queueNext) {
     "@type": "Article",
     "headline": ${JSON.stringify(quiz.title)},
     "description": ${JSON.stringify(quiz.description)},
+    "image": "${SITE_URL}/assets/img/hero-illustration.jpg",
     "author": {"@type": "Organization", "name": "KickTrivia", "url": "${SITE_URL}/"},
-    "publisher": {"@type": "Organization", "name": "KickTrivia", "url": "${SITE_URL}/"},
+    "publisher": {"@type": "Organization", "name": "KickTrivia", "url": "${SITE_URL}/", "logo": {"@type": "ImageObject", "url": "${SITE_URL}/assets/img/logo.svg"}},
     "datePublished": "${quiz.createdAt}",
     "dateModified": "${quiz.createdAt}",
     "mainEntityOfPage": "${SITE_URL}/quiz/${quiz.id}/",
@@ -390,6 +407,7 @@ ${faqLd}
         <a href="/standings/">Standings</a>
         <a href="/matchday/">Matchday</a>
         <a href="/predictor/">Predictor</a>
+        <a href="/transfers/">Transfers</a>
         <a href="/about/">About</a>
         <a href="/contact/">Contact</a>
       </nav>
@@ -468,6 +486,7 @@ ${faqHtml}
         <a href="/standings/">Standings</a>
         <a href="/matchday/">Matchday</a>
         <a href="/predictor/">Predictor</a>
+        <a href="/transfers/">Transfers</a>
       </nav>
       <p>© 2026 KickTrivia. All rights reserved.</p>
       <p class="disclaimer">KickTrivia is an independent quiz site. It is not affiliated with, endorsed by, or connected to FIFA, UEFA, the Premier League, or any club or broadcaster. Team and competition names are used only to identify the subject of a quiz question.</p>
@@ -483,16 +502,9 @@ ${faqHtml}
 `;
 }
 
-async function updateArchive(quiz) {
-  const p = path.join(ROOT, "quizzes", "index.html");
-  let html = await fs.readFile(p, "utf8");
-  const card = cardHtml(quiz);
-  const gridMarker = '<div class="grid">';
-  const at = html.indexOf(gridMarker);
-  if (at === -1) fail("quizzes/index.html: could not find the quiz grid to insert the new card.");
-  html = html.slice(0, at + gridMarker.length) + "\n          " + card + html.slice(at + gridMarker.length);
-  // Remove the "Coming soon" card for this quiz, if the archive already
-  // teased it (same title). Only the first matching card is removed.
+// Remove the "Coming soon" card for this quiz, if the page already
+// teased it (same title). Only the first matching card is removed.
+function removeComingSoonCard(html, quiz, where) {
   const blocks = [...html.matchAll(/<article class="card">[\s\S]*?<\/article>/g)];
   for (const b of blocks) {
     const block = b[0];
@@ -501,11 +513,47 @@ async function updateArchive(quiz) {
     if (!h3) continue;
     const cardTitle = normText(h3[1].replace(/<[^>]+>/g, ""));
     if (cardTitle && (cardTitle === normText(quiz.title) || cardTitle.includes(normText(quiz.title)) || normText(quiz.title).includes(cardTitle))) {
-      html = html.replace(block, "");
-      log(`removed the matching "Coming soon" card for "${quiz.title}" from the archive.`);
-      break;
+      log(`removed the matching "Coming soon" card for "${quiz.title}" from ${where}.`);
+      return html.replace(block, "");
     }
   }
+  return html;
+}
+
+function prependCard(html, quiz, where) {
+  const gridMarker = '<div class="grid">';
+  const at = html.indexOf(gridMarker);
+  if (at === -1) fail(`${where}: could not find the quiz grid to insert the new card.`);
+  return html.slice(0, at + gridMarker.length) + "\n          " + cardHtml(quiz) + html.slice(at + gridMarker.length);
+}
+
+async function updateArchive(quiz) {
+  const p = path.join(ROOT, "quizzes", "index.html");
+  let html = await fs.readFile(p, "utf8");
+  html = prependCard(html, quiz, "quizzes/index.html");
+  html = removeComingSoonCard(html, quiz, "the archive");
+  await fs.writeFile(p, html, "utf8");
+}
+
+const NUMBER_WORDS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",
+  "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen", "Nineteen", "Twenty"];
+
+async function updateHomepage(quiz) {
+  const p = path.join(ROOT, "index.html");
+  let html = await fs.readFile(p, "utf8");
+  if (html.includes(`/quiz/${quiz.id}/`)) {
+    log("homepage already links this quiz; skipping homepage card.");
+    return;
+  }
+  html = prependCard(html, quiz, "index.html");
+  html = removeComingSoonCard(html, quiz, "the homepage");
+  // Keep the "N quizzes are live now" line honest: recount live cards.
+  const liveCount = (html.match(/tag-live/g) || []).length;
+  const word = NUMBER_WORDS[liveCount] || String(liveCount);
+  html = html.replace(
+    /(<p class="section-sub">)[A-Za-z0-9]+ quizzes are live now\./,
+    `$1${word} quizzes are live now.`
+  );
   await fs.writeFile(p, html, "utf8");
 }
 
@@ -576,7 +624,7 @@ async function main() {
     difficulty: generated.difficulty,
     id: generated.slug,
     language: "en",
-    levels: LEVELS,
+    levels: levelsFor(generated.category),
     questions: generated.questions,
     questionsPerQuiz: QUESTIONS_PER_QUIZ,
     secondsPerQuestion: SECONDS_PER_QUESTION,
@@ -601,6 +649,8 @@ async function main() {
 
   await updateArchive(quiz);
   log("updated quizzes/index.html");
+  await updateHomepage(quiz);
+  log("updated index.html (homepage grid)");
   await updateSitemap(quiz);
   log("updated sitemap.xml");
 

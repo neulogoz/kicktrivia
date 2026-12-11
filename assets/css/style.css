@@ -61,7 +61,8 @@ h2 { font-size: 26px; margin: 0 0 6px; }
 .grid { display: grid; gap: 16px; grid-template-columns: 1fr; }
 @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 900px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
-.card { background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 20px; }
+.card { background: var(--card); border: 1px solid var(--card-border); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; }
+.card .btn { margin-top: auto; align-self: flex-start; }
 .card h3 { margin: 0 0 8px; font-size: 20px; }
 .card h3 a { color: var(--text); text-decoration: none; }
 .card h3 a:hover { color: var(--accent); }
@@ -143,7 +144,9 @@ table.score-table { width: 100%; border-collapse: collapse; margin: 16px 0; font
 
 /* Images */
 .hero-img { display: block; width: 100%; height: auto; margin-top: 26px; border-radius: var(--radius); border: 1px solid var(--card-border); }
-.card-thumb { display: block; width: calc(100% + 40px); margin: -20px -20px 14px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
+.card-thumb { display: block; width: calc(100% + 40px); height: auto; margin: -20px -20px 14px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: var(--radius) var(--radius) 0 0; }
+.question-image { margin: 0 0 12px; text-align: center; }
+.question-image img { max-height: 320px; width: auto; max-width: 100%; }
 .article-img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--card-border); margin: 18px 0 6px; }
 figcaption { font-size: 13px; color: var(--muted); margin: 0 0 18px; }
 .credits { font-size: 13px; }

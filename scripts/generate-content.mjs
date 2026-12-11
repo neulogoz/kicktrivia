@@ -449,9 +449,9 @@ async function refreshPredictor(fixtureData) {
     if (card !== orig) { changed = true; out = out.replace(orig, card); }
   }
   if (!changed) return false;
-  const title = `Score Predictor: Premier League — ${escHtml(ukDay(pl[0].utcDate))} | KickTrivia`;
+  const title = `Score Predictor: Premier League Big Matches | KickTrivia`;
   out = out.replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`);
-  out = out.replace(/<h1>[^<]*<\/h1>/, `<h1>Score Predictor: Premier League — ${escHtml(ukDay(pl[0].utcDate))}</h1>`);
+  out = out.replace(/<h1>[^<]*<\/h1>/, `<h1>Score Predictor: Premier League Big Matches</h1>`);
   await writeFile(p, out);
   log(`Predictor: refreshed ${pl.length} fixtures (picks cleared — set manually)`);
   return true;
