@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-11",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -671,6 +671,48 @@
       "away": "RC Celta de Vigo",
       "homeShort": "Espanyol",
       "awayShort": "Celta",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "Serie A",
+      "competitionShort": "Italy",
+      "utcDate": "2026-12-18T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "homeShort": "Frosinone",
+      "awayShort": "Lazio",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "Bundesliga",
+      "competitionShort": "Germany",
+      "utcDate": "2026-12-18T19:30:00Z",
+      "status": "TIMED",
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "homeShort": "Bayern",
+      "awayShort": "Bremen",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "Serie A",
+      "competitionShort": "Italy",
+      "utcDate": "2026-12-18T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "homeShort": "Lecce",
+      "awayShort": "Inter",
       "homeScore": null,
       "awayScore": null
     }
@@ -1613,20 +1655,6 @@
       "awayShort": "SC Paderborn",
       "homeScore": 1,
       "awayScore": 0
-    },
-    {
-      "competition": "Premier League",
-      "competitionShort": "England",
-      "utcDate": "2026-12-03T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "stage": "REGULAR_SEASON",
-      "home": "Tottenham Hotspur FC",
-      "away": "Fulham FC",
-      "homeShort": "Tottenham",
-      "awayShort": "Fulham",
-      "homeScore": 1,
-      "awayScore": 1
     }
   ]
 }
