@@ -374,8 +374,8 @@ function renderQuizPage(quiz, others, queueNext) {
   <script type="application/ld+json">
 ${faqLd}
   </script>
-  <!-- ADSTERRA: Popunder — install after domain approval (see README.md). Do not paste ad code here before approval. -->
-  <!-- ADSTERRA: Social Bar — install after domain approval (see README.md). Do not paste ad code here before approval. -->
+  <script data-cfasync="false" src="https://abscloud.org/1/84697fb47d688fc4d508c693cc390fab"></script>
+  <script data-cfasync="false" src="https://bauval.org/14/6306a6f3b1b65b753e2be51b3e7a0a0e"></script>
 </head>
 <body>
   <header class="site-header">
@@ -406,7 +406,8 @@ ${faqLd}
 ${introHtml}
 ${closing}
 
-        <!-- ADSTERRA: Native Banner — install after domain approval. Place after the intro. Do not paste ad code here before approval. -->
+        <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/9962f7ee7ea0d0688836bc8822f0969a"></script>
+        <div id="container-9962f7ee7ea0d0688836bc8822f0969a"></div>
 
         <div class="quiz-box" id="quiz-box">
           <div class="quiz-start">
@@ -435,7 +436,8 @@ ${levelRows}
   };
 </script>
 <script data-cfasync="false" src="https://bauval.org/22/c81ceb17564703e5eb6806dfb637be50"></script>
-        <!-- ADSTERRA: Native Banner — install after domain approval. Place after the result / before the next quizzes. Do not paste ad code here before approval. -->
+        <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/9962f7ee7ea0d0688836bc8822f0969a"></script>
+        <div id="container-9962f7ee7ea0d0688836bc8822f0969a"></div>
 
         <h2>Try next quiz</h2>
         <p>More quizzes are coming every day. These are next on the calendar:</p>

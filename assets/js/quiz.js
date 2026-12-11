@@ -45,9 +45,15 @@
     timeLeft = SECONDS;
     var q = questions[index];
     var pct = Math.round((index / questions.length) * 100);
+    var imgHtml = q.image
+      ? '<p class="question-image"><img src="' + escapeHtml(q.image) + '" alt="' +
+        escapeHtml(q.imageAlt || "Player silhouette") +
+        '" style="max-width:100%;height:auto;border-radius:12px;display:block;margin:0 auto" loading="lazy"></p>'
+      : "";
     var html =
       '<div class="quiz-progress"><span>Question ' + (index + 1) + " of " + questions.length + '</span><span class="timer" id="quiz-timer">' + timeLeft + 's</span></div>' +
       '<div class="progress-bar"><span style="width:' + pct + '%"></span></div>' +
+      imgHtml +
       '<p class="question">' + escapeHtml(q.text) + "</p>" +
       '<ul class="options">' +
       q.options.map(function (opt, i) {
