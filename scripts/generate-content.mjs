@@ -409,51 +409,100 @@ function replaceSection(html, startMarker, endMarker, replacement) {
 
 // ------------------------------------------------------------- predictor --
 // Refresh the 5 biggest upcoming Premier League fixtures on
-// predictor/index.html. The KickTrivia scoreline picks are CLEARED for
-// any changed fixture: a pick is an opinion and is never invented here.
+// predictor/index.html. The KickTrivia scoreline picks are CLEARED only
+// for a fixture that is new to the page: a pick is an opinion and is
+// never invented here, but it must survive while its fixture stays.
 async function refreshPredictor(fixtureData) {
   if (!fixtureData?.fixtures?.length) return false;
   const p = path.join(ROOT, "predictor", "index.html");
   let html;
   try { html = await fs.readFile(p, "utf8"); } catch { return false; }
-  // The 5 biggest upcoming PL fixtures: rank by how many traditional
-  // "big six" clubs are involved, then earliest first. For MW15 this
-  // reproduces the live predictor's five (Man City-Chelsea, Arsenal-
-  // Bournemouth, Liverpool-Leeds, Crystal Palace-Man Utd, Hull-Tottenham).
+  // football-data.org names carry suffixes ("Liverpool FC",
+  // "AFC Bournemouth"); the page uses short names, so normalize before
+  // ranking or comparing — exact matching silently ranked nothing.
+  const short = (s) => String(s || "").replace(/^AFC /, "").replace(/ (FC|AFC)$/, "");
+  const labelOf = (f) => `${short(f.home)} v ${short(f.away)}`;
   const BIG6 = ["Arsenal", "Chelsea", "Liverpool", "Manchester City", "Manchester United", "Tottenham Hotspur"];
-  const bigCount = (f) => (BIG6.includes(f.home) ? 1 : 0) + (BIG6.includes(f.away) ? 1 : 0);
-  const pl = fixtureData.fixtures
-    .filter((f) => f.competition === "Premier League")
-    .sort((a, b) => bigCount(b) - bigCount(a) || String(a.utcDate).localeCompare(String(b.utcDate)))
-    .slice(0, 5);
-  if (pl.length < 3) { log("Predictor: fewer than 3 upcoming PL fixtures — leaving predictor unchanged"); return false; }
+  const bigCount = (f) => (BIG6.includes(short(f.home)) ? 1 : 0) + (BIG6.includes(short(f.away)) ? 1 : 0);
+  const plAll = fixtureData.fixtures.filter((f) => f.competition === "Premier League");
   const cards = [...html.matchAll(/<article class="pred-match"[\s\S]*?<\/article>/g)];
-  if (cards.length !== pl.length) {
-    log(`Predictor: ${cards.length} cards on page vs ${pl.length} fixtures — leaving predictor unchanged (manual update needed)`);
+  if (cards.length !== 5) {
+    log(`Predictor: ${cards.length} cards on page, expected 5 — leaving predictor unchanged (manual update needed)`);
     return false;
+  }
+  // Existing cards by fixture label, so a pick follows its fixture.
+  const existing = new Map();
+  for (const m of cards) {
+    const raw = (m[0].match(/data-label="([^"]*)"/) || [])[1];
+    // Attribute values are HTML-escaped ("Brighton &amp; Hove Albion");
+    // decode so they compare equal to labelOf() output.
+    const label = raw && raw.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+    if (label) existing.set(label, m[0]);
+  }
+  // Keep the current five while any of them is still upcoming: the
+  // weekend set and its manually-set picks must not churn mid-weekend
+  // (re-ranking nightly replaced fixtures and cleared every pick).
+  // Re-select the 5 biggest only once all five have been played.
+  const known = new Set([...plAll,
+    ...(fixtureData.results || []).filter((r) => r.competition === "Premier League"),
+  ].map(labelOf));
+  const upcomingByLabel = new Map(plAll.map((f) => [labelOf(f), f]));
+  const currentLabels = [...existing.keys()];
+  const keepCurrent = existing.size === cards.length
+    && currentLabels.every((l) => known.has(l))
+    && currentLabels.some((l) => upcomingByLabel.has(l));
+  let pl;
+  if (keepCurrent) {
+    pl = currentLabels.map((l) => upcomingByLabel.get(l) || null);
+  } else {
+    pl = [...plAll]
+      .sort((a, b) => bigCount(b) - bigCount(a) || String(a.utcDate).localeCompare(String(b.utcDate)))
+      .slice(0, 5);
+    if (pl.length < 5) { log("Predictor: fewer than 5 upcoming PL fixtures — leaving predictor unchanged"); return false; }
   }
   let changed = false;
   let out = html;
   for (let i = 0; i < pl.length; i++) {
     const f = pl[i];
-    const label = `${f.home} v ${f.away}`;
-    const meta = `Premier League · ${ukDay(f.utcDate)} · ${ukTime(f.utcDate)} UK`;
+    if (!f) continue; // already played: card stays exactly as it was
+    const label = labelOf(f);
+    const meta = `Premier League \u00b7 ${ukDay(f.utcDate)} \u00b7 ${ukTime(f.utcDate)} UK`;
     let card = cards[i][0];
     const orig = card;
     card = card.replace(/data-label="[^"]*"/, `data-label="${escHtml(label)}"`);
-    card = card.replace(/data-our-home="\d+"/, `data-our-home=""`);
-    card = card.replace(/data-our-away="\d+"/, `data-our-away=""`);
     card = card.replace(/<p class="pred-meta">[\s\S]*?<\/p>/, `<p class="pred-meta">${escHtml(meta)}</p>`);
-    card = card.replace(/<p class="pred-teams">[\s\S]*?<\/p>/, `<p class="pred-teams">${escHtml(f.home)} <span class="pred-vs">v</span> ${escHtml(f.away)}</p>`);
-    card = card.replace(/<p class="pred-our"[^>]*>[\s\S]*?<\/p>/, `<p class="pred-our">KickTrivia's pick for this match is coming soon — check back before kick-off.</p>`);
+    card = card.replace(/<p class="pred-teams">[\s\S]*?<\/p>/, `<p class="pred-teams">${escHtml(short(f.home))} <span class="pred-vs">v</span> ${escHtml(short(f.away))}</p>`);
+    let side = 0;
+    card = card.replace(/<div class="pred-team-pick"><span>[^<]*<\/span>/g, () =>
+      `<div class="pred-team-pick"><span>${escHtml(short(side++ === 0 ? f.home : f.away))}</span>`);
+    side = 0;
+    card = card.replace(/aria-label="One (fewer|more) goal for [^"]*"/g, (m, w) =>
+      `aria-label="One ${w} goal for ${escHtml(short(side++ < 2 ? f.home : f.away))}"`);
+    const prev = existing.get(label);
+    if (prev) {
+      // Same fixture as before: keep its pick exactly as set.
+      const oh = (prev.match(/data-our-home="([^"]*)"/) || [])[1] ?? "";
+      const oa = (prev.match(/data-our-away="([^"]*)"/) || [])[1] ?? "";
+      const our = (prev.match(/<p class="pred-our"[^>]*>[\s\S]*?<\/p>/) || [])[0];
+      card = card.replace(/data-our-home="[^"]*"/, `data-our-home="${oh}"`);
+      card = card.replace(/data-our-away="[^"]*"/, `data-our-away="${oa}"`);
+      if (our) card = card.replace(/<p class="pred-our"[^>]*>[\s\S]*?<\/p>/, our);
+    } else {
+      // New fixture: clear the pick until it is set manually.
+      card = card.replace(/data-our-home="[^"]*"/, `data-our-home=""`);
+      card = card.replace(/data-our-away="[^"]*"/, `data-our-away=""`);
+      card = card.replace(/<p class="pred-our"[^>]*>[\s\S]*?<\/p>/, `<p class="pred-our">KickTrivia's pick for this match is coming soon \u2014 check back before kick-off.</p>`);
+    }
     if (card !== orig) { changed = true; out = out.replace(orig, card); }
   }
   if (!changed) return false;
-  const title = `Score Predictor: Premier League Big Matches | KickTrivia`;
-  out = out.replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`);
-  out = out.replace(/<h1>[^<]*<\/h1>/, `<h1>Score Predictor: Premier League Big Matches</h1>`);
+  if (!keepCurrent) {
+    const title = `Score Predictor: Premier League \u2014 ${escHtml(ukDay(pl[0].utcDate))} | KickTrivia`;
+    out = out.replace(/<title>[^<]*<\/title>/, `<title>${title}</title>`);
+    out = out.replace(/<h1>[^<]*<\/h1>/, `<h1>Score Predictor: Premier League \u2014 ${escHtml(ukDay(pl[0].utcDate))}</h1>`);
+  }
   await writeFile(p, out);
-  log(`Predictor: refreshed ${pl.length} fixtures (picks cleared — set manually)`);
+  log(`Predictor: refreshed ${pl.filter(Boolean).length} fixtures (picks kept for unchanged fixtures, cleared for new ones)`);
   return true;
 }
 
