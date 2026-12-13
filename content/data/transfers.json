@@ -1,14 +1,44 @@
 {
-  "generatedAt": "2026-12-10",
+  "generatedAt": "2026-12-13",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
     {
+      "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
+      "summary": "Arsenal have compiled a shortlist of eight forwards while Vinicius Junior is reportedly not an option.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
+      "player": "Vini Jr",
+      "clubs": [
+        "Arsenal"
+      ],
+      "firstSeen": "2026-12-13",
+      "published": "2026-12-12",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Verbruggen on Man Utd radar - Sunday's gossip",
+      "summary": "Brighton goalkeeper Bart Verbruggen is reportedly a target for Manchester United while Juventus are eyeing Liam Delap.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
+      "player": "Bart Verbruggen",
+      "clubs": [
+        "Manchester United",
+        "Brighton",
+        "Juventus"
+      ],
+      "firstSeen": "2026-12-13",
+      "published": "2026-12-12",
+      "classifiedBy": "gemini"
+    },
+    {
       "title": "Emery signs new Villa deal until 2031",
-      "summary": "Aston Villa manager Unai Emery has signed a new contract running until 2031.",
+      "summary": "Aston Villa manager Unai Emery has officially signed a new contract with the club running until 2031.",
       "status": "official",
       "source": "BBC Sport",
       "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
-      "player": "",
+      "player": "Unai Emery",
       "clubs": [
         "Aston Villa"
       ],
@@ -84,32 +114,6 @@
       "firstSeen": "2026-12-10",
       "published": "2026-12-10",
       "classifiedBy": "gemini"
-    },
-    {
-      "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
-      "summary": "Newspaper reports indicate that Liverpool are increasingly likely to re-sign a defender.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
-      "player": "",
-      "clubs": [
-        "Liverpool"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-08",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Dundee United prepare for possible Cameron recall to Rangers - gossip",
-      "summary": "Dundee United ponder possible January exit, former Celtic boss weighs in on transfers and St Johnstone attacker backed.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6gm3p4rp8n2o?at_medium=RSS&at_campaign=rss",
-      "player": "",
-      "clubs": [],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-09",
-      "classifiedBy": "rules"
     }
   ]
 }
