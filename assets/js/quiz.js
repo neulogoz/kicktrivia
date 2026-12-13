@@ -16,6 +16,9 @@
   var QUIZ;
   try { QUIZ = JSON.parse(dataEl.textContent); } catch (e) { return; }
   var SECONDS = QUIZ.secondsPerQuestion || 20;
+  /* Optional voluntary "Support us" Smartlink on the result screen.
+     Empty string = button hidden. Score is never gated behind it. */
+  var SUPPORT_URL = "";
   var SUDDEN_DEATH = QUIZ.mode === "sudden-death";
   var questions = QUIZ.questions || [];
   var index = 0, score = 0, streak = 0, timerId = null, timeLeft = SECONDS, answered = false;
@@ -158,6 +161,7 @@
       '<button class="btn" id="quiz-copy-btn" type="button">Copy Link</button>' +
       '<a class="btn btn-secondary" id="quiz-wa-btn" href="' + waUrl + '" target="_blank" rel="noopener">Share on WhatsApp</a>' +
       '<button class="btn btn-secondary" id="quiz-retry-btn" type="button">Play Again</button>' +
+      (SUPPORT_URL ? '<a class="btn btn-secondary" href="' + SUPPORT_URL + '" target="_blank" rel="noopener sponsored">Support Us</a>' : "") +
       "</div>" +
       "<p id=\"quiz-share-note\"></p>" +
       "</div>" +
