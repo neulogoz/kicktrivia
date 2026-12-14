@@ -161,6 +161,8 @@
       '<button class="btn" id="quiz-copy-btn" type="button">Copy Link</button>' +
       '<a class="btn btn-secondary" id="quiz-wa-btn" href="' + waUrl + '" target="_blank" rel="noopener">Share on WhatsApp</a>' +
       '<button class="btn btn-secondary" id="quiz-retry-btn" type="button">Play Again</button>' +
+      '<button class="btn btn-secondary" id="quiz-card-btn" type="button">Share Score Card</button>' +
+      '<button class="btn btn-secondary" id="quiz-card-dl-btn" type="button">Download Card</button>' +
       (SUPPORT_URL ? '<a class="btn btn-secondary" href="' + SUPPORT_URL + '" target="_blank" rel="noopener sponsored">Support Us</a>' : "") +
       "</div>" +
       "<p id=\"quiz-share-note\"></p>" +
@@ -170,6 +172,8 @@
 
     recordPlay();
     el("quiz-retry-btn").addEventListener("click", startQuiz);
+    el("quiz-card-btn").addEventListener("click", function () { shareScoreCard(level, suddenEnd, shareText, pageUrl, false); });
+    el("quiz-card-dl-btn").addEventListener("click", function () { shareScoreCard(level, suddenEnd, shareText, pageUrl, true); });
     el("quiz-copy-btn").addEventListener("click", function () {
       var text = shareText + " " + pageUrl;
       var note = el("quiz-share-note");
@@ -178,6 +182,60 @@
         navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text, done); });
       } else { fallbackCopy(text, done); }
     });
+  }
+
+  function shareScoreCard(level, suddenEnd, shareText, pageUrl, downloadOnly) {
+    var note = el("quiz-share-note");
+    var canvas = document.createElement("canvas");
+    canvas.width = 1080; canvas.height = 1350;
+    var c = canvas.getContext("2d");
+    var grad = c.createLinearGradient(0, 0, 0, 1350);
+    grad.addColorStop(0, "#0b1f14"); grad.addColorStop(1, "#123524");
+    c.fillStyle = grad; c.fillRect(0, 0, 1080, 1350);
+    c.strokeStyle = "#f5c542"; c.lineWidth = 10; c.strokeRect(36, 36, 1008, 1278);
+    c.textAlign = "center";
+    c.fillStyle = "#f5c542"; c.font = "bold 72px Arial, sans-serif";
+    c.fillText("KickTrivia", 540, 170);
+    c.fillStyle = "#ffffff"; c.font = "bold 54px Arial, sans-serif";
+    wrapText(c, QUIZ.title, 540, 300, 900, 66);
+    c.fillStyle = "#f5c542"; c.font = "bold 260px Arial, sans-serif";
+    c.fillText(score + " / " + questions.length, 540, 760);
+    c.fillStyle = "#ffffff"; c.font = "bold 64px Arial, sans-serif";
+    c.fillText(level.label, 540, 890);
+    c.font = "44px Arial, sans-serif";
+    c.fillText(suddenEnd ? "Sudden Death survivor" : "Can you beat my score?", 540, 990);
+    c.fillStyle = "#9fe8bb"; c.font = "bold 46px Arial, sans-serif";
+    c.fillText("kicktrivia-teal.vercel.app", 540, 1200);
+    canvas.toBlob(function (blob) {
+      if (!blob) { if (note) note.textContent = "Score card could not be created on this device."; return; }
+      var file = null;
+      try { file = new File([blob], "kicktrivia-score.png", { type: "image/png" }); } catch (e) { file = null; }
+      if (!downloadOnly && file && navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
+        navigator.share({ files: [file], text: shareText + " " + pageUrl }).catch(function () { downloadCard(blob, note); });
+      } else {
+        downloadCard(blob, note);
+      }
+    }, "image/png");
+  }
+
+  function downloadCard(blob, note) {
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "kicktrivia-score.png";
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
+    if (note) note.textContent = "Score card downloaded — share it anywhere to challenge a friend.";
+    toast("Score card ready!");
+  }
+
+  function wrapText(c, text, x, y, maxWidth, lineHeight) {
+    var words = String(text).split(" "), line = "", yy = y;
+    for (var i = 0; i < words.length; i++) {
+      var test = line ? line + " " + words[i] : words[i];
+      if (c.measureText(test).width > maxWidth && line) { c.fillText(line, x, yy); line = words[i]; yy += lineHeight; }
+      else { line = test; }
+    }
+    if (line) c.fillText(line, x, yy);
   }
 
   function fallbackCopy(text, done) {
