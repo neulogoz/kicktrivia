@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kicktrivia-teal.vercel.app/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://kicktrivia-teal.vercel.app/quizzes/</loc><lastmod>2026-12-13</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://kicktrivia-teal.vercel.app/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://kicktrivia-teal.vercel.app/quizzes/</loc><lastmod>2026-12-14</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://kicktrivia-teal.vercel.app/quiz/who-am-i-guess-the-player-from-3-clues-10-football-legends/</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kicktrivia-teal.vercel.app/quiz/how-well-do-you-know-marvel-movies-10-question-quiz/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kicktrivia-teal.vercel.app/quiz/guess-the-club-by-its-badge-10-football-clubs/</loc><lastmod>2026-12-13</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kicktrivia-teal.vercel.app/quiz/guess-the-song-from-the-lyrics-10-global-hits/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
