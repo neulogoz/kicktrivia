@@ -1,7 +1,23 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
+    {
+      "title": "Bayern want Spurs winger Moore - Monday's gossip",
+      "summary": "Bayern Munich are reportedly planning a move for Tottenham Hotspur winger Mikey Moore as part of the latest football gossip.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+      "player": "Mikey Moore",
+      "clubs": [
+        "Bayern Munich",
+        "Tottenham Hotspur",
+        "Real Madrid"
+      ],
+      "firstSeen": "2026-12-14",
+      "published": "2026-12-13",
+      "classifiedBy": "gemini"
+    },
     {
       "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
       "summary": "Arsenal have compiled a shortlist of eight forwards while Vini Jr is reportedly off the table.",
@@ -99,18 +115,6 @@
       "clubs": [
         "Man United"
       ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-10",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Transfer rumors, news: Watkins to make a return to the Premier League?",
-      "summary": "Ollie Watkins is rumored to be linked with a move back to the Premier League following a stint in Saudi Arabia.",
-      "status": "rumor",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
-      "player": "Ollie Watkins",
-      "clubs": [],
       "firstSeen": "2026-12-10",
       "published": "2026-12-10",
       "classifiedBy": "gemini"
