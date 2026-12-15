@@ -22,6 +22,7 @@
   var SUDDEN_DEATH = QUIZ.mode === "sudden-death";
   var questions = QUIZ.questions || [];
   var index = 0, score = 0, streak = 0, timerId = null, timeLeft = SECONDS, answered = false;
+  var results = []; // per-question true/false, for the Wordle-style share grid
 
   function el(id) { return document.getElementById(id); }
   function toast(msg) {
@@ -45,7 +46,7 @@
   }
 
   function startQuiz() {
-    index = 0; score = 0; streak = 0;
+    index = 0; score = 0; streak = 0; results = [];
     renderQuestion();
   }
 
@@ -97,6 +98,7 @@
     clearInterval(timerId);
     var q = questions[index];
     var correct = choice === q.correctIndex;
+    results[index] = correct;
     if (correct) { score += 1; streak += 1; } else { streak = 0; }
     var suddenEnd = SUDDEN_DEATH && !correct;
 
@@ -136,13 +138,22 @@
     return levels[levels.length - 1] || { label: "Fan", message: "" };
   }
 
+  function shareGrid() {
+    // Green = correct, red = wrong/timeout, white = never reached (Sudden Death).
+    return questions.map(function (_, i) {
+      return results[i] === true ? "\u{1F7E9}" : (results[i] === false ? "\u{1F7E5}" : "\u2B1C");
+    }).join("");
+  }
+
   function renderResult(suddenEnd) {
     var level = levelFor(score);
+    var grid = shareGrid();
     var shareText = suddenEnd
       ? "Sudden Death: I survived " + score + (score === 1 ? " question" : " questions") + " (" + level.label + ") on the KickTrivia quiz \"" + QUIZ.title + "\" — can you beat me?"
       : "I scored " + score + "/" + questions.length + " (" + level.label + ") on the KickTrivia quiz \"" + QUIZ.title + "\" — can you beat me?";
+    shareText += "\n" + grid;
     var pageUrl = window.location.href.split("#")[0];
-    var waUrl = "https://wa.me/?text=" + encodeURIComponent(shareText + " " + pageUrl);
+    var waUrl = "https://wa.me/?text=" + encodeURIComponent(shareText + "\n" + pageUrl);
 
     var keyRows = questions.map(function (q, i) {
       return "<tr><td>" + (i + 1) + "</td><td>" + escapeHtml(q.text) + "</td><td>" +
@@ -156,6 +167,8 @@
         : "<p>Your score</p>") +
       '<p class="score-big">' + score + " / " + questions.length + "</p>" +
       '<p class="level">' + escapeHtml(level.label) + "</p>" +
+      '<p class="share-grid" aria-label="Your result grid">' + grid + "</p>" +
+      '<p id="quiz-day-streak"></p>' +
       "<p>" + escapeHtml(level.message) + "</p>" +
       '<div class="share-row">' +
       '<button class="btn" id="quiz-copy-btn" type="button">Copy Link</button>' +
@@ -175,7 +188,7 @@
     el("quiz-card-btn").addEventListener("click", function () { shareScoreCard(level, suddenEnd, shareText, pageUrl, false); });
     el("quiz-card-dl-btn").addEventListener("click", function () { shareScoreCard(level, suddenEnd, shareText, pageUrl, true); });
     el("quiz-copy-btn").addEventListener("click", function () {
-      var text = shareText + " " + pageUrl;
+      var text = shareText + "\n" + pageUrl;
       var note = el("quiz-share-note");
       function done() { if (note) note.textContent = "Link copied — paste it anywhere to challenge a friend."; toast("Link copied!"); }
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -201,9 +214,17 @@
     c.fillStyle = "#f5c542"; c.font = "bold 260px Arial, sans-serif";
     c.fillText(score + " / " + questions.length, 540, 760);
     c.fillStyle = "#ffffff"; c.font = "bold 64px Arial, sans-serif";
-    c.fillText(level.label, 540, 890);
+    c.fillText(level.label, 540, 870);
+    // Result grid drawn as squares (emoji rendering varies by device).
+    var sq = 56, gap = 14, totalW = questions.length * sq + (questions.length - 1) * gap;
+    var sx = 540 - totalW / 2;
+    questions.forEach(function (_, i) {
+      c.fillStyle = results[i] === true ? "#2ecc71" : (results[i] === false ? "#e74c3c" : "#ecf0f1");
+      c.fillRect(sx + i * (sq + gap), 920, sq, sq);
+    });
+    c.fillStyle = "#ffffff";
     c.font = "44px Arial, sans-serif";
-    c.fillText(suddenEnd ? "Sudden Death survivor" : "Can you beat my score?", 540, 990);
+    c.fillText(suddenEnd ? "Sudden Death survivor" : "Can you beat my score?", 540, 1060);
     c.fillStyle = "#9fe8bb"; c.font = "bold 46px Arial, sans-serif";
     c.fillText("kicktrivia-teal.vercel.app", 540, 1200);
     canvas.toBlob(function (blob) {
@@ -211,7 +232,7 @@
       var file = null;
       try { file = new File([blob], "kicktrivia-score.png", { type: "image/png" }); } catch (e) { file = null; }
       if (!downloadOnly && file && navigator.canShare && navigator.canShare({ files: [file] }) && navigator.share) {
-        navigator.share({ files: [file], text: shareText + " " + pageUrl }).catch(function () { downloadCard(blob, note); });
+        navigator.share({ files: [file], text: shareText + "\n" + pageUrl }).catch(function () { downloadCard(blob, note); });
       } else {
         downloadCard(blob, note);
       }
@@ -257,6 +278,20 @@
       localStorage.setItem(key, String(n));
       var slot = el("quiz-plays");
       if (slot) slot.textContent = "Finished on this device: " + n + (n === 1 ? " time." : " times.");
+      // Honest per-device day streak: consecutive local calendar days with a
+      // finished quiz (any quiz) on this browser. Never a site-wide claim.
+      var today = new Date(); today.setHours(0, 0, 0, 0);
+      var last = parseInt(localStorage.getItem("kicktrivia-last-day") || "0", 10);
+      var days = parseInt(localStorage.getItem("kicktrivia-day-streak") || "0", 10);
+      var diff = Math.round((today.getTime() - last) / 86400000);
+      if (!last || diff > 1) days = 1;
+      else if (diff === 1) days += 1;
+      localStorage.setItem("kicktrivia-last-day", String(today.getTime()));
+      localStorage.setItem("kicktrivia-day-streak", String(days));
+      var ds = el("quiz-day-streak");
+      if (ds) ds.textContent = days > 1
+        ? "\u{1F525} " + days + "-day streak on this device — come back tomorrow to keep it alive."
+        : "Come back tomorrow to start a day streak.";
     } catch (e) { /* storage unavailable — quiz still works */ }
   }
 
