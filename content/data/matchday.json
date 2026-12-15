@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -41,20 +41,6 @@
       "away": "Tottenham Hotspur FC",
       "homeShort": "Hull City",
       "awayShort": "Tottenham",
-      "homeScore": null,
-      "awayScore": null
-    },
-    {
-      "competition": "La Liga",
-      "competitionShort": "Spain",
-      "utcDate": "2026-12-14T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "home": "RCD Espanyol de Barcelona",
-      "away": "RC Celta de Vigo",
-      "homeShort": "Espanyol",
-      "awayShort": "Celta",
       "homeScore": null,
       "awayScore": null
     },
@@ -606,6 +592,20 @@
     }
   ],
   "results": [
+    {
+      "competition": "La Liga",
+      "competitionShort": "Spain",
+      "utcDate": "2026-12-14T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "RC Celta de Vigo",
+      "homeShort": "Espanyol",
+      "awayShort": "Celta",
+      "homeScore": 1,
+      "awayScore": 1
+    },
     {
       "competition": "La Liga",
       "competitionShort": "Spain",
@@ -1487,48 +1487,6 @@
       "awayShort": "Feyenoord",
       "homeScore": 3,
       "awayScore": 2
-    },
-    {
-      "competition": "La Liga",
-      "competitionShort": "Spain",
-      "utcDate": "2026-12-07T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "home": "Sevilla FC",
-      "away": "Málaga CF",
-      "homeShort": "Sevilla FC",
-      "awayShort": "Málaga",
-      "homeScore": 6,
-      "awayScore": 1
-    },
-    {
-      "competition": "Serie A",
-      "competitionShort": "Italy",
-      "utcDate": "2026-12-07T19:45:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "home": "ACF Fiorentina",
-      "away": "Cagliari Calcio",
-      "homeShort": "Fiorentina",
-      "awayShort": "Cagliari",
-      "homeScore": 3,
-      "awayScore": 1
-    },
-    {
-      "competition": "Serie A",
-      "competitionShort": "Italy",
-      "utcDate": "2026-12-07T17:30:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "home": "Venezia FC",
-      "away": "US Sassuolo Calcio",
-      "homeShort": "Venezia FC",
-      "awayShort": "Sassuolo",
-      "homeScore": 2,
-      "awayScore": 1
     }
   ]
 }

@@ -1,7 +1,82 @@
 {
-  "generatedAt": "2026-12-14",
+  "generatedAt": "2026-12-15",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
+    {
+      "title": "Celtic-linked Chiakha could make January move - gossip",
+      "summary": "Celtic target Amin Chiakha could potentially leave Rosenborg during the January transfer window.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo?at_medium=RSS&at_campaign=rss",
+      "player": "Amin Chiakha",
+      "clubs": [
+        "Celtic",
+        "Rosenborg"
+      ],
+      "firstSeen": "2026-12-15",
+      "published": "2026-12-15",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Man Utd latest: Three in in January? The latest names linked with a move to Old Trafford",
+      "summary": "Manchester United are linked with potential new additions in the upcoming January transfer window.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "player": "",
+      "clubs": [
+        "Manchester United"
+      ],
+      "firstSeen": "2026-12-15",
+      "published": "2026-12-15",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+      "summary": "Paris St-Germain are reportedly competing with Arsenal for the signature of RB Leipzig player Antonio Nusa.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+      "player": "Antonio Nusa",
+      "clubs": [
+        "Arsenal",
+        "Paris St-Germain",
+        "RB Leipzig"
+      ],
+      "firstSeen": "2026-12-15",
+      "published": "2026-12-14",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Palace latest: Eagles open to ending Guessand’s loan from Villa",
+      "summary": "Crystal Palace are reportedly open to ending a loan deal from Aston Villa.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "player": "",
+      "clubs": [
+        "Crystal Palace",
+        "Aston Villa"
+      ],
+      "firstSeen": "2026-12-15",
+      "published": "2026-12-14",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Papers: PSG join race for Arsenal target Nusa",
+      "summary": "Newspaper reports indicate that Paris St-Germain have joined the race to sign Arsenal target Nusa.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
+      "player": "Antonio Nusa",
+      "clubs": [
+        "Arsenal",
+        "Paris St-Germain"
+      ],
+      "firstSeen": "2026-12-15",
+      "published": "2026-12-14",
+      "classifiedBy": "gemini"
+    },
     {
       "title": "Bayern want Spurs winger Moore - Monday's gossip",
       "summary": "Bayern Munich are reportedly planning a move for Tottenham Hotspur winger Mikey Moore as part of the latest football gossip.",
@@ -46,77 +121,6 @@
       ],
       "firstSeen": "2026-12-13",
       "published": "2026-12-12",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Emery signs new Villa deal until 2031",
-      "summary": "Unai Emery has signed a new contract to remain Aston Villa manager until 2031.",
-      "status": "official",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko?at_medium=RSS&at_campaign=rss",
-      "player": "Unai Emery",
-      "clubs": [
-        "Aston Villa"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-10",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Emery signs new long-term Aston Villa deal",
-      "summary": "Unai Emery has committed his future to Aston Villa by signing a new five-year deal.",
-      "status": "official",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13608449/aston-villa-manager-unai-emery-commits-long-term-future-to-club-by-signing-new-contract-until-2031",
-      "player": "",
-      "clubs": [
-        "Aston Villa"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-10",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
-      "summary": "Arsenal have ended their pursuit of Vinicius Jr according to Thursday gossip.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
-      "player": "Vinicius Jr",
-      "clubs": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-09",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Rice signs new Arsenal contract until 2031",
-      "summary": "Declan Rice has signed a new long-term contract at Arsenal.",
-      "status": "official",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
-      "player": "Declan Rice",
-      "clubs": [
-        "Arsenal"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-08",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "The pressure's on Man United to sign quality reinforcements in January",
-      "summary": "Manchester United faces pressure to secure quality reinforcements during the January transfer window.",
-      "status": "rumor",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
-      "player": "",
-      "clubs": [
-        "Man United"
-      ],
-      "firstSeen": "2026-12-10",
-      "published": "2026-12-10",
       "classifiedBy": "gemini"
     }
   ]
