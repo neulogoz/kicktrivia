@@ -23,6 +23,28 @@
   var questions = QUIZ.questions || [];
   var index = 0, score = 0, streak = 0, timerId = null, timeLeft = SECONDS, answered = false;
   var results = []; // per-question true/false, for the Wordle-style share grid
+  /* Score-continuation bridge: ?from=career4&score=2&done=9,10&boss=8
+     (1-based question numbers). The two questions already revealed in the
+     video count as answered, the unanswered final boss is played first,
+     then the rest in normal order. Invalid/mismatched params are ignored
+     and the quiz behaves exactly as before. */
+  var CONT = (function () {
+    try {
+      var qs = new URLSearchParams(window.location.search);
+      if (!qs.get("from")) return null;
+      var done = (qs.get("done") || "").split(",").map(function (n) { return parseInt(n, 10) - 1; })
+        .filter(function (n, i, a) { return n >= 0 && n < questions.length && a.indexOf(n) === i; });
+      var boss = parseInt(qs.get("boss"), 10) - 1;
+      var claimed = parseInt(qs.get("score"), 10);
+      if (!done.length || boss < 0 || boss >= questions.length || done.indexOf(boss) !== -1) return null;
+      if (claimed !== done.length) return null; // never grant a score the link cannot account for
+      var order = [boss].concat(questions.map(function (_, i) { return i; })
+        .filter(function (i) { return i !== boss && done.indexOf(i) === -1; }));
+      return { done: done, boss: boss, order: order, used: false };
+    } catch (e) { return null; }
+  })();
+  var playOrder = questions.map(function (_, i) { return i; });
+  var doneCount = 0;
 
   function el(id) { return document.getElementById(id); }
   function toast(msg) {
@@ -34,34 +56,51 @@
   }
 
   function renderStart() {
+    var contHtml = CONT
+      ? "<p><strong>You're already " + CONT.done.length + "/" + questions.length + " from the video.</strong> The final boss is your next question — finish all " + questions.length + " to lock in your score.</p>"
+      : "";
     box.innerHTML =
       '<div class="quiz-start">' +
       "<p><strong>" + questions.length + " questions &middot; " + SECONDS + " seconds each</strong></p>" +
+      contHtml +
       (SUDDEN_DEATH
         ? "<p><strong>Sudden Death:</strong> one wrong answer — or one timeout — and the quiz ends. How many can you survive?</p>"
         : "<p>Answer fast — the timer moves on when it hits zero. Your score and fan level appear at the end, with the full answer key.</p>") +
-      '<button class="btn" id="quiz-start-btn" type="button">Start Quiz</button>' +
+      '<button class="btn" id="quiz-start-btn" type="button">' + (CONT ? "Continue — Final Boss First" : "Start Quiz") + '</button>' +
       "</div>";
     el("quiz-start-btn").addEventListener("click", startQuiz);
   }
 
   function startQuiz() {
-    index = 0; score = 0; streak = 0; results = [];
+    index = 0; results = [];
+    if (CONT && !CONT.used) {
+      CONT.used = true;
+      playOrder = CONT.order.slice();
+      doneCount = CONT.done.length;
+      score = doneCount; streak = doneCount;
+      CONT.done.forEach(function (i) { results[i] = true; });
+    } else {
+      // Play Again always restarts the full quiz from zero.
+      playOrder = questions.map(function (_, i) { return i; });
+      doneCount = 0; score = 0; streak = 0;
+    }
     renderQuestion();
   }
+  function currentQ() { return questions[playOrder[index]]; }
 
   function renderQuestion() {
     answered = false;
     timeLeft = SECONDS;
-    var q = questions[index];
-    var pct = Math.round((index / questions.length) * 100);
+    var q = currentQ();
+    var shown = doneCount + index + 1;
+    var pct = Math.round(((doneCount + index) / questions.length) * 100);
     var imgHtml = q.image
       ? '<p class="question-image"><img src="' + escapeHtml(q.image) + '" alt="' +
         escapeHtml(q.imageAlt || "Player silhouette") +
         '" style="max-width:100%;max-height:320px;width:auto;height:auto;border-radius:12px;display:block;margin:0 auto" loading="lazy"></p>'
       : "";
     var html =
-      '<div class="quiz-progress"><span>Question ' + (index + 1) + " of " + questions.length + '</span><span class="streak">Streak &times;' + streak + '</span><span class="timer" id="quiz-timer">' + timeLeft + 's</span></div>' +
+      '<div class="quiz-progress"><span>Question ' + shown + " of " + questions.length + (doneCount && index === 0 ? ' &middot; Final Boss' : '') + '</span><span class="streak">Streak &times;' + streak + '</span><span class="timer" id="quiz-timer">' + timeLeft + 's</span></div>' +
       '<div class="progress-bar"><span style="width:' + pct + '%"></span></div>' +
       imgHtml +
       '<p class="question">' + escapeHtml(q.text) + "</p>" +
@@ -96,9 +135,9 @@
     if (answered) return;
     answered = true;
     clearInterval(timerId);
-    var q = questions[index];
+    var q = currentQ();
     var correct = choice === q.correctIndex;
-    results[index] = correct;
+    results[playOrder[index]] = correct;
     if (correct) { score += 1; streak += 1; } else { streak = 0; }
     var suddenEnd = SUDDEN_DEATH && !correct;
 
@@ -119,13 +158,13 @@
       (suddenEnd ? "<p><strong>Sudden Death — quiz over.</strong> You survived " + score + (score === 1 ? " question." : " questions.") + "</p>" : "") +
       '<p class="fact">' + escapeHtml(q.fact) + "</p>" +
       '<button class="btn" id="quiz-next-btn" type="button">' +
-      (!suddenEnd && index + 1 < questions.length ? "Next Question" : "See My Result") +
+      (!suddenEnd && index + 1 < playOrder.length ? "Next Question" : "See My Result") +
       "</button>";
     fb.hidden = false;
     el("quiz-next-btn").addEventListener("click", function () {
       if (suddenEnd) { renderResult(true); return; }
       index += 1;
-      if (index < questions.length) renderQuestion();
+      if (index < playOrder.length) renderQuestion();
       else renderResult(false);
     });
   }
@@ -152,7 +191,7 @@
       ? "Sudden Death: I survived " + score + (score === 1 ? " question" : " questions") + " (" + level.label + ") on the KickTrivia quiz \"" + QUIZ.title + "\" — can you beat me?"
       : "I scored " + score + "/" + questions.length + " (" + level.label + ") on the KickTrivia quiz \"" + QUIZ.title + "\" — can you beat me?";
     shareText += "\n" + grid;
-    var pageUrl = window.location.href.split("#")[0];
+    var pageUrl = window.location.href.split("#")[0].split("?")[0];
     var waUrl = "https://wa.me/?text=" + encodeURIComponent(shareText + "\n" + pageUrl);
 
     var keyRows = questions.map(function (q, i) {
