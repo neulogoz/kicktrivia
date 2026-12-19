@@ -1,7 +1,109 @@
 {
-  "generatedAt": "2026-12-16",
+  "generatedAt": "2026-12-19",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
+    {
+      "title": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
+      "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur.",
+      "status": "rumor",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
+      "player": "Ollie Watkins",
+      "clubs": [
+        "Arsenal",
+        "Manchester United",
+        "Tottenham Hotspur"
+      ],
+      "firstSeen": "2026-12-19",
+      "published": "2026-12-19",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho states that Endrick's chances of leaving the club have worsened following his request to depart.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+      "player": "Endrick",
+      "clubs": [
+        "Real Madrid"
+      ],
+      "firstSeen": "2026-12-19",
+      "published": "2026-12-19",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
+      "summary": "Bayern Munich are weighing up potential short- and long-term replacements for the injured Harry Kane.",
+      "status": "rumor",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
+      "player": "Harry Kane",
+      "clubs": [
+        "Bayern Munich"
+      ],
+      "firstSeen": "2026-12-19",
+      "published": "2026-12-19",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "summary": "Federico Chiesa is reportedly seeking a Liverpool exit and a return to Serie A in Saturday's gossip.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+      "player": "Federico Chiesa",
+      "clubs": [
+        "Liverpool"
+      ],
+      "firstSeen": "2026-12-19",
+      "published": "2026-12-18",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Players will be happy to join Man City - Maresca",
+      "summary": "Manchester City manager Enzo Maresca says players will still be happy to join the club despite no January transfer plans and potential sanctions.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
+      "player": "",
+      "clubs": [
+        "Manchester City"
+      ],
+      "firstSeen": "2026-12-19",
+      "published": "2026-12-18",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "summary": "Ronald Araujo has opened up about his Barcelona struggles as he becomes a favourite following a move to Liverpool.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+      "player": "Ronald Araujo",
+      "clubs": [
+        "Barcelona",
+        "Liverpool"
+      ],
+      "firstSeen": "2026-12-19",
+      "published": "2026-12-18",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "summary": "Ruben Amorim faces the challenge of reviving the fortunes of AC Milan almost a year after his exit from Manchester United.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+      "player": "Ruben Amorim",
+      "clubs": [
+        "Manchester United",
+        "AC Milan"
+      ],
+      "firstSeen": "2026-12-19",
+      "published": "2026-12-16",
+      "classifiedBy": "gemini"
+    },
     {
       "title": "Celtic-linked Chiakha could make January move - gossip",
       "summary": "Celtic target Amin Chiakha could potentially leave Rosenborg during the January transfer window.",
@@ -15,112 +117,6 @@
       ],
       "firstSeen": "2026-12-15",
       "published": "2026-12-15",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Man Utd latest: Three in in January? The latest names linked with a move to Old Trafford",
-      "summary": "Manchester United are linked with potential new additions in the upcoming January transfer window.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "player": "",
-      "clubs": [
-        "Manchester United"
-      ],
-      "firstSeen": "2026-12-15",
-      "published": "2026-12-15",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
-      "summary": "Paris St-Germain are reportedly competing with Arsenal for the signature of RB Leipzig player Antonio Nusa.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
-      "player": "Antonio Nusa",
-      "clubs": [
-        "Arsenal",
-        "Paris St-Germain",
-        "RB Leipzig"
-      ],
-      "firstSeen": "2026-12-15",
-      "published": "2026-12-14",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Palace latest: Eagles open to ending Guessand’s loan from Villa",
-      "summary": "Crystal Palace are reportedly open to ending a loan deal from Aston Villa.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "player": "",
-      "clubs": [
-        "Crystal Palace",
-        "Aston Villa"
-      ],
-      "firstSeen": "2026-12-15",
-      "published": "2026-12-14",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Papers: PSG join race for Arsenal target Nusa",
-      "summary": "Newspaper reports indicate that Paris St-Germain have joined the race to sign Arsenal target Nusa.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13623854/arsenal-transfer-news-psg-join-race-for-gunners-target-rb-leipzig-winger-antonio-nusa-paper-talk",
-      "player": "Antonio Nusa",
-      "clubs": [
-        "Arsenal",
-        "Paris St-Germain"
-      ],
-      "firstSeen": "2026-12-15",
-      "published": "2026-12-14",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Bayern want Spurs winger Moore - Monday's gossip",
-      "summary": "Bayern Munich are reportedly planning a move for Tottenham Hotspur winger Mikey Moore as part of the latest football gossip.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
-      "player": "Mikey Moore",
-      "clubs": [
-        "Bayern Munich",
-        "Tottenham Hotspur",
-        "Real Madrid"
-      ],
-      "firstSeen": "2026-12-14",
-      "published": "2026-12-13",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
-      "summary": "Arsenal have compiled a shortlist of eight forwards while Vini Jr is reportedly off the table.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
-      "player": "Vini Jr",
-      "clubs": [
-        "Arsenal"
-      ],
-      "firstSeen": "2026-12-13",
-      "published": "2026-12-12",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Verbruggen on Man Utd radar - Sunday's gossip",
-      "summary": "Brighton goalkeeper Bart Verbruggen is targeted by Manchester United and Juventus are eyeing Liam Delap.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
-      "player": "Bart Verbruggen",
-      "clubs": [
-        "Manchester United",
-        "Brighton",
-        "Juventus"
-      ],
-      "firstSeen": "2026-12-13",
-      "published": "2026-12-12",
       "classifiedBy": "gemini"
     }
   ]
