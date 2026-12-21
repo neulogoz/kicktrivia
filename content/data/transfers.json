@@ -1,7 +1,80 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-21",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
+    {
+      "title": "Swansea agree fee for winger Ronald's Mexico move",
+      "summary": "Swansea City have agreed a fee with Mexican side Club Necaxa for the transfer of winger Ronald.",
+      "status": "negotiation",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
+      "player": "Ronald",
+      "clubs": [
+        "Swansea City",
+        "Club Necaxa"
+      ],
+      "firstSeen": "2026-12-21",
+      "published": "2026-12-21",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+      "summary": "Manchester United are planning their January transfer strategy with needs to sign a striker, centre-back, and left-back.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+      "player": "",
+      "clubs": [
+        "Manchester United"
+      ],
+      "firstSeen": "2026-12-21",
+      "published": "2026-12-21",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Man Utd's most significant transfer window ever - but can they spend?",
+      "summary": "Manchester United face their most significant transfer window in January as they look to strengthen their squad.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13626463/man-utd-transfers",
+      "player": "",
+      "clubs": [
+        "Manchester United"
+      ],
+      "firstSeen": "2026-12-21",
+      "published": "2026-12-21",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
+      "summary": "Bayern Munich are reportedly confident of securing a deal to convince Rio Ngumoha to leave Liverpool.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
+      "player": "Rio Ngumoha",
+      "clubs": [
+        "Bayern Munich",
+        "Liverpool",
+        "Juventus"
+      ],
+      "firstSeen": "2026-12-21",
+      "published": "2026-12-20",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "summary": "Arsenal have identified Norway winger Antonio Nusa as a target for their January transfer wishlist.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+      "player": "Antonio Nusa",
+      "clubs": [
+        "Arsenal"
+      ],
+      "firstSeen": "2026-12-21",
+      "published": "2026-12-20",
+      "classifiedBy": "gemini"
+    },
     {
       "title": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
       "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur.",
@@ -44,79 +117,6 @@
       ],
       "firstSeen": "2026-12-19",
       "published": "2026-12-19",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "summary": "Federico Chiesa is reportedly seeking a Liverpool exit and a return to Serie A in Saturday's gossip.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
-      "player": "Federico Chiesa",
-      "clubs": [
-        "Liverpool"
-      ],
-      "firstSeen": "2026-12-19",
-      "published": "2026-12-18",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Players will be happy to join Man City - Maresca",
-      "summary": "Manchester City manager Enzo Maresca says players will still be happy to join the club despite no January transfer plans and potential sanctions.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c804www9gqpwo?at_medium=RSS&at_campaign=rss",
-      "player": "",
-      "clubs": [
-        "Manchester City"
-      ],
-      "firstSeen": "2026-12-19",
-      "published": "2026-12-18",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
-      "summary": "Ronald Araujo has opened up about his Barcelona struggles as he becomes a favourite following a move to Liverpool.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
-      "player": "Ronald Araujo",
-      "clubs": [
-        "Barcelona",
-        "Liverpool"
-      ],
-      "firstSeen": "2026-12-19",
-      "published": "2026-12-18",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
-      "summary": "Ruben Amorim faces the challenge of reviving the fortunes of AC Milan almost a year after his exit from Manchester United.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
-      "player": "Ruben Amorim",
-      "clubs": [
-        "Manchester United",
-        "AC Milan"
-      ],
-      "firstSeen": "2026-12-19",
-      "published": "2026-12-16",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Celtic-linked Chiakha could make January move - gossip",
-      "summary": "Celtic target Amin Chiakha could potentially leave Rosenborg during the January transfer window.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw8084zgev8eo?at_medium=RSS&at_campaign=rss",
-      "player": "Amin Chiakha",
-      "clubs": [
-        "Celtic",
-        "Rosenborg"
-      ],
-      "firstSeen": "2026-12-15",
-      "published": "2026-12-15",
       "classifiedBy": "gemini"
     }
   ]
