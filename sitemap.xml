@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kicktrivia-teal.vercel.app/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://kicktrivia-teal.vercel.app/quizzes/</loc><lastmod>2026-12-19</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://kicktrivia-teal.vercel.app/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://kicktrivia-teal.vercel.app/quizzes/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://kicktrivia-teal.vercel.app/quiz/football-records-quiz-fastest-oldest-and-most-expensive/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kicktrivia-teal.vercel.app/quiz/how-well-do-you-know-the-fifa-world-cup-10-questions/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kicktrivia-teal.vercel.app/quiz/how-well-do-you-know-famous-movie-characters-10-questions/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://kicktrivia-teal.vercel.app/quiz/champions-league-quiz-can-you-score-10-out-of-10/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
