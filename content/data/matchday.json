@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21",
+  "generatedAt": "2026-12-22",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -141,9 +141,79 @@
       "awayShort": "Arsenal",
       "homeScore": null,
       "awayScore": null
+    },
+    {
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "utcDate": "2026-12-29T19:30:00Z",
+      "status": "TIMED",
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "home": "Hull City AFC",
+      "away": "Leeds United FC",
+      "homeShort": "Hull City",
+      "awayShort": "Leeds United",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "utcDate": "2026-12-29T19:30:00Z",
+      "status": "TIMED",
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "home": "Tottenham Hotspur FC",
+      "away": "Brighton & Hove Albion FC",
+      "homeShort": "Tottenham",
+      "awayShort": "Brighton Hove",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "utcDate": "2026-12-29T20:15:00Z",
+      "status": "TIMED",
+      "matchday": 18,
+      "stage": "REGULAR_SEASON",
+      "home": "Everton FC",
+      "away": "Manchester City FC",
+      "homeShort": "Everton",
+      "awayShort": "Man City",
+      "homeScore": null,
+      "awayScore": null
     }
   ],
   "results": [
+    {
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "utcDate": "2026-12-21T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 16,
+      "stage": "REGULAR_SEASON",
+      "home": "Chelsea FC",
+      "away": "Aston Villa FC",
+      "homeShort": "Chelsea",
+      "awayShort": "Aston Villa",
+      "homeScore": 0,
+      "awayScore": 2
+    },
+    {
+      "competition": "La Liga",
+      "competitionShort": "Spain",
+      "utcDate": "2026-12-21T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 17,
+      "stage": "REGULAR_SEASON",
+      "home": "Athletic Club",
+      "away": "Real Betis Balompié",
+      "homeShort": "Athletic",
+      "awayShort": "Real Betis",
+      "homeScore": 2,
+      "awayScore": 1
+    },
     {
       "competition": "La Liga",
       "competitionShort": "Spain",
@@ -661,62 +731,6 @@
       "awayShort": "Lazio",
       "homeScore": 2,
       "awayScore": 6
-    },
-    {
-      "competition": "Premier League",
-      "competitionShort": "England",
-      "utcDate": "2026-12-14T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "home": "Hull City AFC",
-      "away": "Tottenham Hotspur FC",
-      "homeShort": "Hull City",
-      "awayShort": "Tottenham",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "competition": "La Liga",
-      "competitionShort": "Spain",
-      "utcDate": "2026-12-14T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 16,
-      "stage": "REGULAR_SEASON",
-      "home": "RCD Espanyol de Barcelona",
-      "away": "RC Celta de Vigo",
-      "homeShort": "Espanyol",
-      "awayShort": "Celta",
-      "homeScore": 1,
-      "awayScore": 1
-    },
-    {
-      "competition": "Serie A",
-      "competitionShort": "Italy",
-      "utcDate": "2026-12-14T19:45:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "home": "Juventus FC",
-      "away": "AC Monza",
-      "homeShort": "Juventus",
-      "awayShort": "Monza",
-      "homeScore": 1,
-      "awayScore": 2
-    },
-    {
-      "competition": "Serie A",
-      "competitionShort": "Italy",
-      "utcDate": "2026-12-14T17:30:00Z",
-      "status": "FINISHED",
-      "matchday": 15,
-      "stage": "REGULAR_SEASON",
-      "home": "Atalanta BC",
-      "away": "Genoa CFC",
-      "homeShort": "Atalanta",
-      "awayShort": "Genoa",
-      "homeScore": 3,
-      "awayScore": 0
     }
   ]
 }
