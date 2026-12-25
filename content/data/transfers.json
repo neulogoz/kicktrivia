@@ -1,122 +1,123 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
     {
-      "title": "Swansea agree fee for winger Ronald's Mexico move",
-      "summary": "Swansea City have agreed a fee with Mexican side Club Necaxa for the transfer of winger Ronald.",
-      "status": "negotiation",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c6wyyjvw18lyo?at_medium=RSS&at_campaign=rss",
-      "player": "Ronald",
-      "clubs": [
-        "Swansea City",
-        "Club Necaxa"
-      ],
-      "firstSeen": "2026-12-21",
-      "published": "2026-12-21",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
-      "summary": "Manchester United are planning their January transfer strategy with needs to sign a striker, centre-back, and left-back.",
+      "title": "Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino wants Manchester United to sign warriors during the January transfer window.",
       "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
       "player": "",
       "clubs": [
         "Manchester United"
       ],
-      "firstSeen": "2026-12-21",
-      "published": "2026-12-21",
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-25",
       "classifiedBy": "gemini"
     },
     {
-      "title": "Man Utd's most significant transfer window ever - but can they spend?",
-      "summary": "Manchester United face their most significant transfer window in January as they look to strengthen their squad.",
-      "status": "rumor",
+      "title": "Richarlison set for Trabzonspor move after Spurs agree deal",
+      "summary": "Richarlison has completed his transfer from Tottenham to Trabzonspor.",
+      "status": "official",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "player": "Richarlison",
+      "clubs": [
+        "Trabzonspor",
+        "Tottenham"
+      ],
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-25",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Aston Villa latest: Buendia pens new Villa deal",
+      "summary": "Buendia has signed a new contract with Aston Villa.",
+      "status": "official",
       "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13626463/man-utd-transfers",
-      "player": "",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "player": "Buendia",
       "clubs": [
-        "Manchester United"
+        "Aston Villa"
       ],
-      "firstSeen": "2026-12-21",
-      "published": "2026-12-21",
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-25",
       "classifiedBy": "gemini"
     },
     {
-      "title": "Bayern confident of Ngumoha deal - Monday's gossip",
-      "summary": "Bayern Munich are reportedly confident of securing a deal to convince Rio Ngumoha to leave Liverpool.",
+      "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+      "summary": "Arsenal are interested in a potential January loan move for Real Madrid winger Vinícius Júnior.",
       "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo?at_medium=RSS&at_campaign=rss",
-      "player": "Rio Ngumoha",
+      "source": "ESPN",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+      "player": "Vinícius Júnior",
       "clubs": [
-        "Bayern Munich",
-        "Liverpool",
-        "Juventus"
-      ],
-      "firstSeen": "2026-12-21",
-      "published": "2026-12-20",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
-      "summary": "Arsenal have identified Norway winger Antonio Nusa as a target for their January transfer wishlist.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
-      "player": "Antonio Nusa",
-      "clubs": [
+        "Real Madrid",
         "Arsenal"
       ],
-      "firstSeen": "2026-12-21",
-      "published": "2026-12-20",
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-25",
       "classifiedBy": "gemini"
     },
     {
-      "title": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
-      "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur.",
-      "status": "rumor",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
-      "player": "Ollie Watkins",
-      "clubs": [
-        "Arsenal",
-        "Manchester United",
-        "Tottenham Hotspur"
-      ],
-      "firstSeen": "2026-12-19",
-      "published": "2026-12-19",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "summary": "Real Madrid manager Jose Mourinho states that Endrick's chances of leaving the club have worsened following his request to depart.",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "summary": "Friday's gossip indicates Arsenal are targeting a January move for Vinicius Jr, alongside interest involving Roma, Chelsea, and Manchester United.",
       "status": "rumor",
       "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-      "player": "Endrick",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "player": "Vinicius Jr",
       "clubs": [
-        "Real Madrid"
+        "Arsenal",
+        "Roma",
+        "Chelsea"
       ],
-      "firstSeen": "2026-12-19",
-      "published": "2026-12-19",
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-24",
       "classifiedBy": "gemini"
     },
     {
-      "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
-      "summary": "Bayern Munich are weighing up potential short- and long-term replacements for the injured Harry Kane.",
-      "status": "rumor",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
-      "player": "Harry Kane",
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "summary": "Richarlison will leave Tottenham to join Trabzonspor in a deal worth up to £10m.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "player": "Richarlison",
       "clubs": [
-        "Bayern Munich"
+        "Trabzonspor",
+        "Tottenham"
       ],
-      "firstSeen": "2026-12-19",
-      "published": "2026-12-19",
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-24",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
+      "summary": "Richarlison's exit marks the fourth consecutive year that Tottenham's top scorer has left the club.",
+      "status": "official",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "player": "Richarlison",
+      "clubs": [
+        "Spurs"
+      ],
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-24",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
+      "summary": "Arsenal are linked with potential signings Vini Jr and Nusa.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "player": "Vini Jr",
+      "clubs": [
+        "Arsenal",
+        "Nusa"
+      ],
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-24",
       "classifiedBy": "gemini"
     }
   ]

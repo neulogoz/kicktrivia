@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24",
+  "generatedAt": "2026-12-25",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -279,6 +279,20 @@
       "away": "Chelsea FC",
       "homeShort": "Ipswich Town",
       "awayShort": "Chelsea",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "Premier League",
+      "competitionShort": "England",
+      "utcDate": "2027-01-01T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "homeShort": "Leeds United",
+      "awayShort": "Everton",
       "homeScore": null,
       "awayScore": null
     }
