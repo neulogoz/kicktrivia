@@ -1,7 +1,109 @@
 {
-  "generatedAt": "2026-12-25",
+  "generatedAt": "2026-12-26",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
+    {
+      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
+      "summary": "Trent Alexander-Arnold is linked with a move to Bayern Munich in Saturday's gossip.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
+      "player": "Trent Alexander-Arnold",
+      "clubs": [
+        "Bayern Munich",
+        "Manchester United",
+        "Tottenham"
+      ],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-26",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Celtic keen on Gannon-Doak loan return - gossip",
+      "summary": "Celtic are reportedly keen on a temporary deal for a winger and expect to bid for a midfielder.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo?at_medium=RSS&at_campaign=rss",
+      "player": "",
+      "clubs": [
+        "Celtic"
+      ],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-26",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "summary": "Richarlison will leave Tottenham to join Trabzonspor in a deal worth up to £10m on 1 January.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+      "player": "Richarlison",
+      "clubs": [
+        "Tottenham",
+        "Trabzonspor"
+      ],
+      "firstSeen": "2026-12-25",
+      "published": "2026-12-24",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Barry to remain with England as Ipswich move off",
+      "summary": "Anthony Barry will stay with England after talks regarding the Ipswich Town head coach position ended.",
+      "status": "negotiation",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "player": "Anthony Barry",
+      "clubs": [
+        "England",
+        "Ipswich Town"
+      ],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-24",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "summary": "Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half year deal.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "player": "Sam Kerr",
+      "clubs": [
+        "Chelsea",
+        "Gotham FC"
+      ],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-22",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Scotland forward Davidson to join Tottenham",
+      "summary": "Scotland forward Lauren Davidson is set to join Tottenham from SK Brann in January.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "player": "Lauren Davidson",
+      "clubs": [
+        "Tottenham",
+        "SK Brann"
+      ],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-22",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Every Premier League club's January transfer plans revealed",
+      "summary": "Premier League clubs' plans for the January transfer window have been revealed.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+      "player": "",
+      "clubs": [],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-22",
+      "classifiedBy": "gemini"
+    },
     {
       "title": "Pochettino demands 'warriors' in Man United January transfer push",
       "summary": "Mauricio Pochettino wants Manchester United to sign warriors during the January transfer window.",
@@ -14,110 +116,6 @@
       ],
       "firstSeen": "2026-12-25",
       "published": "2026-12-25",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Richarlison set for Trabzonspor move after Spurs agree deal",
-      "summary": "Richarlison has completed his transfer from Tottenham to Trabzonspor.",
-      "status": "official",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "player": "Richarlison",
-      "clubs": [
-        "Trabzonspor",
-        "Tottenham"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-25",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Aston Villa latest: Buendia pens new Villa deal",
-      "summary": "Buendia has signed a new contract with Aston Villa.",
-      "status": "official",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "player": "Buendia",
-      "clubs": [
-        "Aston Villa"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-25",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
-      "summary": "Arsenal are interested in a potential January loan move for Real Madrid winger Vinícius Júnior.",
-      "status": "rumor",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-      "player": "Vinícius Júnior",
-      "clubs": [
-        "Real Madrid",
-        "Arsenal"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-25",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "summary": "Friday's gossip indicates Arsenal are targeting a January move for Vinicius Jr, alongside interest involving Roma, Chelsea, and Manchester United.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "player": "Vinicius Jr",
-      "clubs": [
-        "Arsenal",
-        "Roma",
-        "Chelsea"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-24",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "summary": "Richarlison will leave Tottenham to join Trabzonspor in a deal worth up to £10m.",
-      "status": "official",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "player": "Richarlison",
-      "clubs": [
-        "Trabzonspor",
-        "Tottenham"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-24",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
-      "summary": "Richarlison's exit marks the fourth consecutive year that Tottenham's top scorer has left the club.",
-      "status": "official",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "player": "Richarlison",
-      "clubs": [
-        "Spurs"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-24",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
-      "summary": "Arsenal are linked with potential signings Vini Jr and Nusa.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "player": "Vini Jr",
-      "clubs": [
-        "Arsenal",
-        "Nusa"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-24",
       "classifiedBy": "gemini"
     }
   ]
