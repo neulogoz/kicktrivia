@@ -1,7 +1,77 @@
 {
-  "generatedAt": "2026-12-26",
+  "generatedAt": "2026-12-27",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
+    {
+      "title": "Papers: Alexander-Arnold to reject PL return",
+      "summary": "Newspaper reports indicate that Alexander-Arnold is set to reject a return to the Premier League.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
+      "player": "Alexander-Arnold",
+      "clubs": [],
+      "firstSeen": "2026-12-27",
+      "published": "2026-12-26",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "summary": "Manchester United and Barcelona are reportedly interested in Crystal Palace striker Jean-Philippe Mateta.",
+      "status": "rumor",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+      "player": "Jean-Philippe Mateta",
+      "clubs": [
+        "Manchester United",
+        "Barcelona",
+        "Crystal Palace"
+      ],
+      "firstSeen": "2026-12-27",
+      "published": "2026-12-26",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "summary": "Sam Kerr has officially rejoined Chelsea from Gotham FC on a three-and-a-half year deal.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "player": "Sam Kerr",
+      "clubs": [
+        "Chelsea",
+        "Gotham FC"
+      ],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-22",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Scotland forward Davidson to join Tottenham",
+      "summary": "Scotland forward Lauren Davidson is set to move to Tottenham from SK Brann in January.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
+      "player": "Davidson",
+      "clubs": [
+        "Tottenham",
+        "SK Brann"
+      ],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-22",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Every Premier League club's January transfer plans revealed",
+      "summary": "The January transfer plans for every Premier League club have been revealed.",
+      "status": "rumor",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+      "player": "",
+      "clubs": [],
+      "firstSeen": "2026-12-26",
+      "published": "2026-12-22",
+      "classifiedBy": "gemini"
+    },
     {
       "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
       "summary": "Trent Alexander-Arnold is linked with a move to Bayern Munich in Saturday's gossip.",
@@ -45,77 +115,6 @@
       ],
       "firstSeen": "2026-12-25",
       "published": "2026-12-24",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Barry to remain with England as Ipswich move off",
-      "summary": "Anthony Barry will stay with England after talks regarding the Ipswich Town head coach position ended.",
-      "status": "negotiation",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
-      "player": "Anthony Barry",
-      "clubs": [
-        "England",
-        "Ipswich Town"
-      ],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-24",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "summary": "Chelsea have re-signed Sam Kerr from Gotham FC on a three-and-a-half year deal.",
-      "status": "official",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "player": "Sam Kerr",
-      "clubs": [
-        "Chelsea",
-        "Gotham FC"
-      ],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-22",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Scotland forward Davidson to join Tottenham",
-      "summary": "Scotland forward Lauren Davidson is set to join Tottenham from SK Brann in January.",
-      "status": "official",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-      "player": "Lauren Davidson",
-      "clubs": [
-        "Tottenham",
-        "SK Brann"
-      ],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-22",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Every Premier League club's January transfer plans revealed",
-      "summary": "Premier League clubs' plans for the January transfer window have been revealed.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-      "player": "",
-      "clubs": [],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-22",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Pochettino demands 'warriors' in Man United January transfer push",
-      "summary": "Mauricio Pochettino wants Manchester United to sign warriors during the January transfer window.",
-      "status": "rumor",
-      "source": "ESPN",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "player": "",
-      "clubs": [
-        "Manchester United"
-      ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-25",
       "classifiedBy": "gemini"
     }
   ]
