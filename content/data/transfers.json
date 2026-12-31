@@ -1,120 +1,120 @@
 {
-  "generatedAt": "2026-12-27",
+  "generatedAt": "2026-12-31",
   "source": "BBC Sport / Sky Sports / ESPN RSS",
   "items": [
     {
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "summary": "Newspaper reports indicate that Alexander-Arnold is set to reject a return to the Premier League.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "player": "Alexander-Arnold",
-      "clubs": [],
-      "firstSeen": "2026-12-27",
-      "published": "2026-12-26",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-      "summary": "Manchester United and Barcelona are reportedly interested in Crystal Palace striker Jean-Philippe Mateta.",
+      "title": "The men's footballers who could be on the move in January",
+      "summary": "BBC Sport examines potential winter transfer moves for various star men's footballers.",
       "status": "rumor",
       "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
-      "player": "Jean-Philippe Mateta",
-      "clubs": [
-        "Manchester United",
-        "Barcelona",
-        "Crystal Palace"
-      ],
-      "firstSeen": "2026-12-27",
-      "published": "2026-12-26",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "summary": "Sam Kerr has officially rejoined Chelsea from Gotham FC on a three-and-a-half year deal.",
-      "status": "official",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
-      "player": "Sam Kerr",
-      "clubs": [
-        "Chelsea",
-        "Gotham FC"
-      ],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-22",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Scotland forward Davidson to join Tottenham",
-      "summary": "Scotland forward Lauren Davidson is set to move to Tottenham from SK Brann in January.",
-      "status": "official",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-      "player": "Davidson",
-      "clubs": [
-        "Tottenham",
-        "SK Brann"
-      ],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-22",
-      "classifiedBy": "gemini"
-    },
-    {
-      "title": "Every Premier League club's January transfer plans revealed",
-      "summary": "The January transfer plans for every Premier League club have been revealed.",
-      "status": "rumor",
-      "source": "Sky Sports",
-      "sourceUrl": "https://www.skysports.com/football/news/11661/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
       "player": "",
       "clubs": [],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-22",
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
       "classifiedBy": "gemini"
     },
     {
-      "title": "Alexander-Arnold linked with Bayern move - Saturday's gossip",
-      "summary": "Trent Alexander-Arnold is linked with a move to Bayern Munich in Saturday's gossip.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cmgrrwdljenno?at_medium=RSS&at_campaign=rss",
-      "player": "Trent Alexander-Arnold",
+      "title": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move",
+      "summary": "Excellent relations reportedly helped conclude JJ Gabriel's move to Real from Manchester United.",
+      "status": "official",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "player": "JJ Gabriel",
       "clubs": [
-        "Bayern Munich",
-        "Manchester United",
-        "Tottenham"
+        "Man Utd",
+        "Real"
       ],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-26",
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
       "classifiedBy": "gemini"
     },
     {
-      "title": "Celtic keen on Gannon-Doak loan return - gossip",
-      "summary": "Celtic are reportedly keen on a temporary deal for a winger and expect to bid for a midfielder.",
-      "status": "rumor",
-      "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo?at_medium=RSS&at_campaign=rss",
+      "title": "Everton latest: Offer made for Espanyol striker",
+      "summary": "Everton has reportedly made an offer for an Espanyol striker.",
+      "status": "negotiation",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11661/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "player": "",
       "clubs": [
-        "Celtic"
+        "Everton",
+        "Espanyol"
       ],
-      "firstSeen": "2026-12-26",
-      "published": "2026-12-26",
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
       "classifiedBy": "gemini"
     },
     {
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "summary": "Richarlison will leave Tottenham to join Trabzonspor in a deal worth up to £10m on 1 January.",
+      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
+      "summary": "Real Madrid have agreed a deal to sign 16-year-old forward JJ Gabriel from Manchester United on a three-year contract.",
       "status": "official",
       "source": "BBC Sport",
-      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "player": "Richarlison",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
+      "player": "JJ Gabriel",
       "clubs": [
-        "Tottenham",
-        "Trabzonspor"
+        "Real Madrid",
+        "Manchester United"
       ],
-      "firstSeen": "2026-12-25",
-      "published": "2026-12-24",
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+      "summary": "Real Madrid have reached an agreement with Manchester United to sign 16-year-old JJ Gabriel.",
+      "status": "official",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "player": "JJ Gabriel",
+      "clubs": [
+        "Real Madrid",
+        "Man Utd"
+      ],
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Jersey sign homegrown ex-Bournemouth striker Pitman",
+      "summary": "Jersey Bulls have signed veteran homegrown striker Brett Pitman on a short-term basis.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cm4gg2qyxv12o?at_medium=RSS&at_campaign=rss",
+      "player": "Pitman",
+      "clubs": [
+        "Jersey Bulls",
+        "Bournemouth"
+      ],
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Farke signs new Leeds contract",
+      "summary": "Leeds manager Daniel Farke has signed a new contract with the club until the summer of 2029.",
+      "status": "official",
+      "source": "Sky Sports",
+      "sourceUrl": "https://www.skysports.com/football/news/11661/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "player": "Daniel Farke",
+      "clubs": [
+        "Leeds"
+      ],
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
+      "classifiedBy": "gemini"
+    },
+    {
+      "title": "Farke signs new Leeds deal until 2029",
+      "summary": "Leeds United manager Daniel Farke has signed a new deal extending his stay at the club until 2029.",
+      "status": "official",
+      "source": "BBC Sport",
+      "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
+      "player": "Daniel Farke",
+      "clubs": [
+        "Leeds United"
+      ],
+      "firstSeen": "2026-12-31",
+      "published": "2026-12-31",
       "classifiedBy": "gemini"
     }
   ]
