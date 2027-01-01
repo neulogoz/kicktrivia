@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "source": "football-data.org",
   "fixtures": [
     {
@@ -825,6 +825,34 @@
       "away": "Newcastle United FC",
       "homeShort": "Man United",
       "awayShort": "Newcastle",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "Bundesliga",
+      "competitionShort": "Germany",
+      "utcDate": "2027-01-08T19:30:00Z",
+      "status": "TIMED",
+      "matchday": 15,
+      "stage": "REGULAR_SEASON",
+      "home": "Borussia Dortmund",
+      "away": "1. FSV Mainz 05",
+      "homeShort": "Dortmund",
+      "awayShort": "Mainz",
+      "homeScore": null,
+      "awayScore": null
+    },
+    {
+      "competition": "La Liga",
+      "competitionShort": "Spain",
+      "utcDate": "2027-01-08T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "stage": "REGULAR_SEASON",
+      "home": "Elche CF",
+      "away": "Getafe CF",
+      "homeShort": "Elche",
+      "awayShort": "Getafe",
       "homeScore": null,
       "awayScore": null
     }
